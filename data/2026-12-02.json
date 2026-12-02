@@ -1,0 +1,103 @@
+{
+  "theme": "Technology & Development",
+  "vocabulary_focus": [
+    {
+      "concept": "To upgrade system / Update software",
+      "expressions": {
+        "en": "Update the software",
+        "cn": "更新软件",
+        "bm_formal": "Memperbaharui perisian",
+        "bm_casual": "Update software / Update system"
+      }
+    },
+    {
+      "concept": "Internet is lagging / Slow connection",
+      "expressions": {
+        "en": "The internet is very slow",
+        "cn": "网速很慢 / 卡网",
+        "bm_formal": "Sambungan internet adalah perlahan",
+        "bm_casual": "Line lambat / Internet bengong"
+      }
+    },
+    {
+      "concept": "Restart the device",
+      "expressions": {
+        "en": "Restart your phone or computer",
+        "cn": "重启设备",
+        "bm_formal": "Mulakan semula peranti",
+        "bm_casual": "Restart phone / Tutup dan buka balik"
+      }
+    },
+    {
+      "concept": "Application error / Bug",
+      "expressions": {
+        "en": "The app has a bug/error",
+        "cn": "应用程序报错 / 有Bug",
+        "bm_formal": "Aplikasi menghadapi ralat",
+        "bm_casual": "App ni error / Ada bug"
+      }
+    },
+    {
+      "concept": "Backup data",
+      "expressions": {
+        "en": "Backup your files",
+        "cn": "备份数据",
+        "bm_formal": "Menyimpan salinan data",
+        "bm_casual": "Backup data dulu"
+      }
+    },
+    {
+      "concept": "Scan QR code",
+      "expressions": {
+        "en": "Scan the QR code",
+        "cn": "扫二维码",
+        "bm_formal": "Imbas kod QR",
+        "bm_casual": "Scan QR code"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing a system crash and server maintenance with your IT colleague in the office.",
+      "key_phrases": [
+        "Sistem ni kena upgrade (This system needs an upgrade)",
+        "Tolong backup data penting (Please backup important data)",
+        "Ada ralat pada aplikasi (There is an error on the application)"
+      ]
+    },
+    "life": {
+      "scenario": "Ordering food at a mamak restaurant and trying to pay using a cashless e-wallet app.",
+      "key_phrases": [
+        "Line internet lambat sangat (The internet line is very slow)",
+        "Tolong scan QR code ni (Please scan this QR code)",
+        "Tunggu kejap, app ni error (Wait a moment, this app is having an error)"
+      ]
+    },
+    "tech": {
+      "scenario": "Troubleshooting a smartphone issue with a friend who is experiencing app freezes.",
+      "key_phrases": [
+        "Cuba restart phone kau (Try restarting your phone)",
+        "Update software ke belum? (Have you updated the software yet?)",
+        "Phone ni ada bug kot (This phone probably has a bug)"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually tell a colleague that the internet is slow in Malaysia? (网速很慢)",
+      "answer": "Line lambat / Internet slow"
+    },
+    {
+      "question": "What is the formal Malay term for 'To update software'? (更新软件)",
+      "answer": "Memperbaharui perisian"
+    },
+    {
+      "question": "How do you casually ask someone to restart their device? (重启设备)",
+      "answer": "Restart phone / Tutup dan buka balik"
+    },
+    {
+      "question": "What is the formal Malay translation for 'Scan the QR code'? (扫二维码)",
+      "answer": "Imbas kod QR"
+    }
+  ]
+}
