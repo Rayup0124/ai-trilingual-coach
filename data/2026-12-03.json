@@ -1,0 +1,103 @@
+{
+  "theme": "Office Communication",
+  "vocabulary_focus": [
+    {
+      "concept": "Follow up on a matter",
+      "expressions": {
+        "en": "Follow up",
+        "cn": "跟进",
+        "bm_formal": "Susulan",
+        "bm_casual": "Follow-up / Tengok balik"
+      }
+    },
+    {
+      "concept": "Have a quick discussion",
+      "expressions": {
+        "en": "Let's discuss briefly",
+        "cn": "讨论一下 / 谈谈",
+        "bm_formal": "Bincang sebentar",
+        "bm_casual": "Sembang jap / Bincang kejap"
+      }
+    },
+    {
+      "concept": "Submit a document",
+      "expressions": {
+        "en": "Submit document",
+        "cn": "呈交文件",
+        "bm_formal": "Mengemukakan dokumen",
+        "bm_casual": "Hantar dokumen"
+      }
+    },
+    {
+      "concept": "Busy with work",
+      "expressions": {
+        "en": "Very busy with work",
+        "cn": "工作很忙",
+        "bm_formal": "Sangat sibuk dengan kerja",
+        "bm_casual": "Busy gila / Banyak kerja"
+      }
+    },
+    {
+      "concept": "Postpone a meeting",
+      "expressions": {
+        "en": "Reschedule the meeting",
+        "cn": "改期开会",
+        "bm_formal": "Menjadualkan semula mesyuarat",
+        "bm_casual": "Tunda meeting / Anjak meeting"
+      }
+    },
+    {
+      "concept": "On leave / Off",
+      "expressions": {
+        "en": "Taking leave",
+        "cn": "请假 / 休假",
+        "bm_formal": "Mengambil cuti",
+        "bm_casual": "Ambil cuti / Off day"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Asking your boss or colleague about the status of a pending report during a busy morning at the office.",
+      "key_phrases": [
+        "Nak buat susulan pasal laporan tu (I want to follow up on that report)",
+        "Boleh kita bincang kejap? (Can we discuss briefly?)",
+        "Saya hantar dokumen by today (I'll submit the document by today)"
+      ]
+    },
+    "life": {
+      "scenario": "Chatting with a colleague during lunch break about your heavy workload and upcoming leave plans.",
+      "key_phrases": [
+        "Minggu ni banyak kerja, busy gila! (This week has a lot of work, super busy!)",
+        "Lepas ni aku nak ambil cuti seminggu (After this I want to take a week's leave)",
+        "Jom makan tengah hari dulu (Let's eat lunch first)"
+      ]
+    },
+    "tech": {
+      "scenario": "Messaging a team member on WhatsApp or Slack regarding a system delay and postponing an online meeting.",
+      "key_phrases": [
+        "System error, kena tunda meeting ke pukul 3? (System error, do we need to postpone the meeting to 3 PM?)",
+        "Nanti saya update dalam group (I will update in the group later)",
+        "Roger saya kalau dah ready (Roger me when you are ready)"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Let's discuss briefly' in Malaysian Malay?",
+      "answer": "Bincang kejap / Sembang jap"
+    },
+    {
+      "question": "What is the formal Malay term for 'Submit document'?",
+      "answer": "Mengemukakan dokumen"
+    },
+    {
+      "question": "How do you casually tell a colleague you need to postpone a meeting?",
+      "answer": "Tunda meeting"
+    },
+    {
+      "question": "What is the casual expression for 'follow up' in a Malaysian office?",
+      "answer": "Follow-up / Tengok balik"
+    }
+  ]
+}
