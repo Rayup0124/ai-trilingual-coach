@@ -1,0 +1,103 @@
+{
+  "theme": "Daily Life",
+  "vocabulary_focus": [
+    {
+      "concept": "Wait a moment",
+      "expressions": {
+        "en": "Wait a moment / Hold on",
+        "cn": "等一下 / 稍等",
+        "bm_formal": "Sila tunggu sebentar",
+        "bm_casual": "Tunggu kejap / Sikit"
+      }
+    },
+    {
+      "concept": "How much is this?",
+      "expressions": {
+        "en": "How much does this cost?",
+        "cn": "这个多少钱？",
+        "bm_formal": "Berapakah harga ini?",
+        "bm_casual": "Berapa ni?"
+      }
+    },
+    {
+      "concept": "Can you give a discount?",
+      "expressions": {
+        "en": "Can you give a cheaper price?",
+        "cn": "可以算便宜一点吗？",
+        "bm_formal": "Bolehkah anda kurangkan harga?",
+        "bm_casual": "Boleh kurang sikit tak?"
+      }
+    },
+    {
+      "concept": "Where is the location?",
+      "expressions": {
+        "en": "Where is the exact location?",
+        "cn": "在哪里？/ 地点在哪里？",
+        "bm_formal": "Di manakah lokasinya?",
+        "bm_casual": "Mana lokasi / Kat mana?"
+      }
+    },
+    {
+      "concept": "I am on the way",
+      "expressions": {
+        "en": "I am currently on my way",
+        "cn": "我在路上了",
+        "bm_formal": "Saya sedang dalam perjalanan",
+        "bm_casual": "On the way / OTW / Saya sedang jalan"
+      }
+    },
+    {
+      "concept": "Thank you very much",
+      "expressions": {
+        "en": "Thank you so much",
+        "cn": "非常感谢",
+        "bm_formal": "Ribuan terima kasih",
+        "bm_casual": "Terima kasih banyak / Tq"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "A colleague asks you to check a report urgently during office hours, but you are currently stepping out for a quick lunch.",
+      "key_phrases": [
+        "Sila tunggu sebentar",
+        "Tunggu kejap",
+        "Saya sedang dalam perjalanan"
+      ]
+    },
+    "life": {
+      "scenario": "You are buying fresh fruits at a neighborhood morning market (pasar pagi) and want to negotiate the price with the vendor.",
+      "key_phrases": [
+        "Berapa ni?",
+        "Boleh kurang sikit tak?",
+        "Terima kasih banyak"
+      ]
+    },
+    "tech": {
+      "scenario": "You are coordinating with a Grab driver or food delivery rider via WhatsApp chat to share your exact pick-up point.",
+      "key_phrases": [
+        "Kat mana?",
+        "On the way",
+        "Tunggu kejap"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually ask 'Can you give a discount?' in Malaysian daily life?",
+      "answer": "Boleh kurang sikit tak?"
+    },
+    {
+      "question": "What is the formal Malay expression for 'Wait a moment'?",
+      "answer": "Sila tunggu sebentar"
+    },
+    {
+      "question": "How do Malaysians casually say 'I am on the way'?",
+      "answer": "On the way / OTW"
+    },
+    {
+      "question": "What is the casual way to ask 'How much is this?'",
+      "answer": "Berapa ni?"
+    }
+  ]
+}
