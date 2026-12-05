@@ -1,0 +1,103 @@
+{
+  "theme": "Technology & Development",
+  "vocabulary_focus": [
+    {
+      "concept": "System upgrade / Update",
+      "expressions": {
+        "en": "System update / Upgrade",
+        "cn": "系统更新 / 升级",
+        "bm_formal": "Peningkatan sistem",
+        "bm_casual": "Update sistem"
+      }
+    },
+    {
+      "concept": "Network connection error",
+      "expressions": {
+        "en": "Connection problem / No internet",
+        "cn": "网络连接问题 / 没网",
+        "bm_formal": "Masalah sambungan rangkaian",
+        "bm_casual": "Line lambat / Tak ada internet"
+      }
+    },
+    {
+      "concept": "Launch an app / Go live",
+      "expressions": {
+        "en": "Launch the application",
+        "cn": "上线应用 / 推出程序",
+        "bm_formal": "Melancarkan aplikasi",
+        "bm_casual": "Launch app / Buka app"
+      }
+    },
+    {
+      "concept": "Data backup",
+      "expressions": {
+        "en": "Backup data",
+        "cn": "备份数据",
+        "bm_formal": "Penyimpanan salinan data",
+        "bm_casual": "Backup data"
+      }
+    },
+    {
+      "concept": "Troubleshooting / Fix a bug",
+      "expressions": {
+        "en": "Solve a technical issue / Fix a bug",
+        "cn": "解决技术故障 / 修复漏洞",
+        "bm_formal": "Menyelesaikan masalah teknikal",
+        "bm_casual": "Setelkan problem / Repair bug"
+      }
+    },
+    {
+      "concept": "Scan QR code",
+      "expressions": {
+        "en": "Scan QR code",
+        "cn": "扫描二维码",
+        "bm_formal": "Imbas kod QR",
+        "bm_casual": "Scan QR"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing a server maintenance schedule with your IT team in the office.",
+      "key_phrases": [
+        "Kita perlu buat peningkatan sistem malam ni.",
+        "Sila pastikan anda buat backup data sebelum pukul 5.",
+        "Ada apa-apa masalah teknikal setakat ni?"
+      ]
+    },
+    "life": {
+      "scenario": "Ordering food at a restaurant using a digital menu via QR code, but the internet is lagging.",
+      "key_phrases": [
+        "Line lambat sangatlah, tak boleh scan QR code.",
+        "Cuba restart phone you atau guna WiFi kedai ni.",
+        "Dah boleh buka app tu? Jom order."
+      ]
+    },
+    "tech": {
+      "scenario": "Collaborating with a developer to fix a bug right before launching a new app feature.",
+      "key_phrases": [
+        "Developer tengah repair bug dekat backend sekarang.",
+        "Bila kita nak launch app version baru ni?",
+        "Pastikan update sistem dah siap sebelum pukul 12 tengah hari."
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Scan the QR code' in Malaysian Malay?",
+      "answer": "Scan QR"
+    },
+    {
+      "question": "What is the formal Malay term for 'System update/upgrade'?",
+      "answer": "Peningkatan sistem"
+    },
+    {
+      "question": "How would a local casually complain about a slow internet connection?",
+      "answer": "Line lambat"
+    },
+    {
+      "question": "What is the formal expression for 'To solve a technical issue'?",
+      "answer": "Menyelesaikan masalah teknikal"
+    }
+  ]
+}
