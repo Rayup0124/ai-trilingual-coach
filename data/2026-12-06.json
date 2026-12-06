@@ -1,0 +1,103 @@
+{
+  "theme": "Office Communication",
+  "vocabulary_focus": [
+    {
+      "concept": "Schedule a meeting",
+      "expressions": {
+        "en": "Let's schedule a meeting.",
+        "cn": "我们安排一个会议吧。",
+        "bm_formal": "Marilah kita jadualkan satu mesyuarat.",
+        "bm_casual": "Jom kita set meeting."
+      }
+    },
+    {
+      "concept": "Submit a report",
+      "expressions": {
+        "en": "Please submit the report by today.",
+        "cn": "请在今天内提交报告。",
+        "bm_formal": "Sila serahkan laporan tersebut sebelum hari ini.",
+        "bm_casual": "Tolong hantar report ni hari ni ya."
+      }
+    },
+    {
+      "concept": "On the way / Busy",
+      "expressions": {
+        "en": "I am currently handling this matter.",
+        "cn": "我目前正在处理这件事。",
+        "bm_formal": "Saya sedang mengendalikan perkara ini.",
+        "bm_casual": "Saya tengah settle-kan benda ni."
+      }
+    },
+    {
+      "concept": "Ask for clarification",
+      "expressions": {
+        "en": "Could you please clarify this point?",
+        "cn": "你能澄清一下这一点吗？",
+        "bm_formal": "Bolehkah anda jelaskan perkara ini?",
+        "bm_casual": "Boleh terang sikit tak?"
+      }
+    },
+    {
+      "concept": "Follow up",
+      "expressions": {
+        "en": "I will follow up on this status.",
+        "cn": "我会跟进这个状态。",
+        "bm_formal": "Saya akan susuli status ini.",
+        "bm_casual": "Nanti saya follow up."
+      }
+    },
+    {
+      "concept": "Take leave",
+      "expressions": {
+        "en": "I will be taking annual leave tomorrow.",
+        "cn": "我明天将休年假。",
+        "bm_formal": "Saya akan mengambil cuti rehat esok.",
+        "bm_casual": "Esok saya cuti."
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing project deadlines and document submissions with a colleague during a morning briefing.",
+      "key_phrases": [
+        "Sila serahkan laporan tersebut",
+        "Jom kita set meeting",
+        "Nanti saya follow up"
+      ]
+    },
+    "life": {
+      "scenario": "Informing your office team chat that you need to take an emergency leave due to a personal matter.",
+      "key_phrases": [
+        "Esok saya cuti",
+        "Saya tengah settle-kan benda ni",
+        "Boleh terang sikit tak?"
+      ]
+    },
+    "tech": {
+      "scenario": "Troubleshooting a software deployment issue and updating the IT ticket status via Slack or WhatsApp.",
+      "key_phrases": [
+        "Saya sedang mengendalikan perkara ini",
+        "Marilah kita jadualkan satu mesyuarat",
+        "Nanti saya follow up"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Let's set a meeting' in Malaysian office culture?",
+      "answer": "Jom kita set meeting."
+    },
+    {
+      "question": "What is the formal Malay expression for 'Please submit the report'?",
+      "answer": "Sila serahkan laporan tersebut."
+    },
+    {
+      "question": "How do you casually tell your colleague 'I will follow up'?",
+      "answer": "Nanti saya follow up."
+    },
+    {
+      "question": "What is the formal Malay phrase for 'I am taking annual leave'?",
+      "answer": "Saya akan mengambil cuti rehat."
+    }
+  ]
+}
