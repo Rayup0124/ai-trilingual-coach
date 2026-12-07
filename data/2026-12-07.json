@@ -1,0 +1,103 @@
+{
+  "theme": "Daily Life",
+  "vocabulary_focus": [
+    {
+      "concept": "Excuse me / Sorry to disturb",
+      "expressions": {
+        "en": "Excuse me / Sorry to bother you",
+        "cn": "不好意思 / 打扰一下",
+        "bm_formal": "Maafkan saya",
+        "bm_casual": "Tumpang tanya / Boss (casual)"
+      }
+    },
+    {
+      "concept": "Wait a moment",
+      "expressions": {
+        "en": "Wait a minute / Hold on",
+        "cn": "等一下",
+        "bm_formal": "Sila tunggu sebentar",
+        "bm_casual": "Tunggu kejap"
+      }
+    },
+    {
+      "concept": "How much is this?",
+      "expressions": {
+        "en": "How much does this cost?",
+        "cn": "这个多少钱？",
+        "bm_formal": "Berapakah harga ini?",
+        "bm_casual": "Berapa ni?"
+      }
+    },
+    {
+      "concept": "Let's go / Move",
+      "expressions": {
+        "en": "Let's go / Let's move",
+        "cn": "我们走吧",
+        "bm_formal": "Mari kita pergi",
+        "bm_casual": "Jom jalan"
+      }
+    },
+    {
+      "concept": "No problem / Can",
+      "expressions": {
+        "en": "No problem / It's doable",
+        "cn": "没问题 / 可以",
+        "bm_formal": "Tiada masalah",
+        "bm_casual": "Boleh / Tak apa"
+      }
+    },
+    {
+      "concept": "See you later",
+      "expressions": {
+        "en": "See you later / Bye",
+        "cn": "待会儿见 / 再见",
+        "bm_formal": "Jumpa lagi",
+        "bm_casual": "Jumpa nanti / Nanti kita roger"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Asking a busy colleague for a quick question at the office.",
+      "key_phrases": [
+        "Tumpang tanya, ada masa sebentar?",
+        "Tunggu kejap ya, saya habiskan ni.",
+        "Boleh tolong saya semak fail ini?"
+      ]
+    },
+    "life": {
+      "scenario": "Buying food at a local mamak stall or pasar malam.",
+      "key_phrases": [
+        "Boss, berapa ni?",
+        "Bungkus satu, tak nak pedas.",
+        "Terima kasih, jumpa lagi!"
+      ]
+    },
+    "tech": {
+      "scenario": "Messaging a tech support teammate via WhatsApp for a system issue.",
+      "key_phrases": [
+        "Maaf ganggu, sistem error la.",
+        "Boleh check server sebentar?",
+        "Roger saya kalau dah settle."
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Wait a minute' in Malay?",
+      "answer": "Tunggu kejap"
+    },
+    {
+      "question": "What is the formal way to say 'Excuse me / Forgive me'?",
+      "answer": "Maafkan saya"
+    },
+    {
+      "question": "How do Malaysians casually say 'Let's go'?",
+      "answer": "Jom"
+    },
+    {
+      "question": "Translate 'How much is this?' into casual Malay.",
+      "answer": "Berapa ni?"
+    }
+  ]
+}
