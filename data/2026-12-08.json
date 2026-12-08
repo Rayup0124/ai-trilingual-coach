@@ -1,0 +1,103 @@
+{
+  "theme": "Technology & Development",
+  "vocabulary_focus": [
+    {
+      "concept": "System maintenance / System update",
+      "expressions": {
+        "en": "System maintenance / Under maintenance",
+        "cn": "系统维护 / 维修中",
+        "bm_formal": "Penyelenggaraan sistem / Dalam penyelenggaraan",
+        "bm_casual": "System tengah maintain / Gantung sekejap"
+      }
+    },
+    {
+      "concept": "Fast internet / Slow internet connection",
+      "expressions": {
+        "en": "High-speed internet / Lagging connection",
+        "cn": "高速网络 / 网络卡顿",
+        "bm_formal": "Internet berkelajuan tinggi / Sambungan internet perlahan",
+        "bm_casual": "Internet laju / Line slow / Lagging"
+      }
+    },
+    {
+      "concept": "Online payment / E-wallet transaction",
+      "expressions": {
+        "en": "Digital payment / Scan QR code",
+        "cn": "电子支付 / 扫码付款",
+        "bm_formal": "Pembayaran digital / Imbas kod QR",
+        "bm_casual": "Bayar online / Scan QR"
+      }
+    },
+    {
+      "concept": "Software bug / System error",
+      "expressions": {
+        "en": "Software glitch / Error message",
+        "cn": "软件漏洞 / 系统报错",
+        "bm_formal": "Pepijat perisian / Ralat sistem",
+        "bm_casual": "System rosak / Ada bug"
+      }
+    },
+    {
+      "concept": "Data backup / Cloud storage",
+      "expressions": {
+        "en": "Backup data / Save to cloud",
+        "cn": "数据备份 / 存入云端",
+        "bm_formal": "Penyimpanan data / Muat naik ke awan",
+        "bm_casual": "Backup data / Simpan dalam cloud"
+      }
+    },
+    {
+      "concept": "Restart device / Reboot system",
+      "expressions": {
+        "en": "Restart the computer / Reboot",
+        "cn": "重启设备 / 重新开机",
+        "bm_formal": "Mulakan semula peranti / Tutup dan buka semula",
+        "bm_casual": "Off and on balik / Restart la"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing a server delay and maintenance schedule with your IT team in a Malaysian office setting.",
+      "key_phrases": [
+        "Penyelenggaraan sistem akan bermula malam ni.",
+        "Line office kita tiba-tiba slow, ada masalah bug ke?",
+        "Tolong backup data sebelum kita restart server."
+      ]
+    },
+    "life": {
+      "scenario": "Paying for groceries at a local convenience store using a cashless e-wallet app.",
+      "key_phrases": [
+        "Boss, saya nak bayar online guna QR code.",
+        "Eh, line slow sikitlah, tak apa tunggu sekejap.",
+        "Dah scan, tolong check masuk tak payment."
+      ]
+    },
+    "tech": {
+      "scenario": "Troubleshooting a mobile app crash or freezing screen with a developer peer.",
+      "key_phrases": [
+        "App ni selalu lag bila tekan button submit.",
+        "Cuba off and on balik phone kau.",
+        "Ada ralat sistem dekat page pendaftaran tu."
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'The internet is slow/lagging' in Malaysian Malay?",
+      "answer": "Line slow / Internet lambat"
+    },
+    {
+      "question": "What is the formal Malay term for 'System maintenance'?",
+      "answer": "Penyelenggaraan sistem"
+    },
+    {
+      "question": "How do Malaysians casually say 'Scan the QR code'?",
+      "answer": "Scan QR"
+    },
+    {
+      "question": "What is the casual expression for 'Restart the device' (turn off and on again)?",
+      "answer": "Off and on balik / Restart"
+    }
+  ]
+}
