@@ -1,0 +1,99 @@
+{
+  "theme": "Office Communication",
+  "vocabulary_focus": [
+    {
+      "concept": "Excuse me / Sorry to interrupt",
+      "expressions": {
+        "en": "Excuse me, do you have a moment?",
+        "cn": "不好意思，请问有空吗？",
+        "bm_formal": "Maafkan saya, bolehkah saya ambil masa sebentar?",
+        "bm_casual": "Boss, ada masa kejap tak?"
+      }
+    },
+    {
+      "concept": "Submit a document",
+      "expressions": {
+        "en": "I would like to submit this report.",
+        "cn": "我想提交这份报告。",
+        "bm_formal": "Saya ingin menyerahkan laporan ini.",
+        "bm_casual": "Saya nak hantar report ni."
+      }
+    },
+    {
+      "concept": "Follow up",
+      "expressions": {
+        "en": "Just following up on the pending task.",
+        "cn": "跟进一下待处理的任务。",
+        "bm_formal": "Saya ingin membuat susulan mengenai tugasan yang belum selesai.",
+        "bm_casual": "Nak follow up sikit pasal kerja tu."
+      }
+    },
+    {
+      "concept": "Meeting invitation",
+      "expressions": {
+        "en": "Please join the meeting at 3 PM.",
+        "cn": "请参加下午3点的会议。",
+        "bm_formal": "Sila sertai mesyuarat pada pukul 3 petang.",
+        "bm_casual": "Join meeting pukul 3 petang ni tau."
+      }
+    },
+    {
+      "concept": "On leave / Out of office",
+      "expressions": {
+        "en": "I am on leave today.",
+        "cn": "我今天请假。",
+        "bm_formal": "Saya mengambil cuti hari ini.",
+        "bm_casual": "Hari ni saya cuti."
+      }
+    },
+    {
+      "concept": "Understood / Noted",
+      "expressions": {
+        "en": "Noted, I will handle it.",
+        "cn": "知道了，我会处理。",
+        "bm_formal": "Faham, saya akan uruskannya.",
+        "bm_casual": "Noted, nanti saya settlekan."
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Asking your manager for a quick review of your monthly report before submission.",
+      "key_phrases": [
+        "Maafkan saya, bolehkah saya ambil masa sebentar?",
+        "Saya ingin menyerahkan laporan ini.",
+        "Faham, saya akan uruskannya."
+      ]
+    },
+    "life": {
+      "scenario": "Informing your colleagues in the WhatsApp group that you will be taking emergency leave tomorrow.",
+      "key_phrases": [
+        "Hari ni saya cuti. (Tomorrow: Esok saya cuti)",
+        "Nak follow up sikit pasal kerja tu.",
+        "Noted, nanti saya settlekan."
+      ]
+    },
+    "tech": {
+      "scenario": "Reminding your team members via Slack/Teams to join the online sprint planning meeting.",
+      "key_phrases": [
+        "Sila sertai mesyuarat pada pukul 3 petang.",
+        "Join meeting pukul 3 petang ni tau.",
+        "Saya nak hantar report ni."
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually tell your colleague 'Boss, do you have a moment?' in Malay?",
+      "answer": "Boss, ada masa kejap tak?"
+    },
+    {
+      "question": "What is the formal Malay expression for 'I want to submit this report'?",
+      "answer": "Saya ingin menyerahkan laporan ini."
+    },
+    {
+      "question": "How do Malaysians casually say 'Noted, I will settle it' using rojak style?",
+      "answer": "Noted, nanti saya settlekan."
+    }
+  ]
+}
