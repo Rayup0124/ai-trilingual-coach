@@ -1,0 +1,103 @@
+{
+  "theme": "Daily Life",
+  "vocabulary_focus": [
+    {
+      "concept": "Excuse me / Sorry to disturb",
+      "expressions": {
+        "en": "Excuse me, can I ask something?",
+        "cn": "不好意思，请问一下？",
+        "bm_formal": "Maafkan saya, boleh saya tanyakan sesuatu?",
+        "bm_casual": "Tumpang tanya / Boss, nak tanya kejap"
+      }
+    },
+    {
+      "concept": "Wait a moment",
+      "expressions": {
+        "en": "Please wait a minute.",
+        "cn": "请等一下。",
+        "bm_formal": "Sila tunggu sebentar.",
+        "bm_casual": "Tunggu jap / Sikit je"
+      }
+    },
+    {
+      "concept": "How much is this?",
+      "expressions": {
+        "en": "How much does this cost?",
+        "cn": "这个多少钱？",
+        "bm_formal": "Berapakah harga ini?",
+        "bm_casual": "Berapa ni?"
+      }
+    },
+    {
+      "concept": "On the way",
+      "expressions": {
+        "en": "I am currently on the way.",
+        "cn": "我正在路上 / 已经在去了。",
+        "bm_formal": "Saya sedang dalam perjalanan.",
+        "bm_casual": "On the way / OTW dah"
+      }
+    },
+    {
+      "concept": "No problem / Can do",
+      "expressions": {
+        "en": "No problem, it can be done.",
+        "cn": "没问题，可以搞定。",
+        "bm_formal": "Tiada masalah, boleh diuruskan.",
+        "bm_casual": "Boleh je / Tak ada hal"
+      }
+    },
+    {
+      "concept": "See you later",
+      "expressions": {
+        "en": "See you later / Bye.",
+        "cn": "待会儿见 / 再见。",
+        "bm_formal": "Jumpa lagi.",
+        "bm_casual": "Jumpa lagi / Nanti kita roger"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Asking a colleague for help during a busy workday or delaying a task slightly.",
+      "key_phrases": [
+        "Maafkan saya, boleh saya tanyakan sesuatu?",
+        "Sila tunggu sebentar.",
+        "Tiada masalah, boleh diuruskan."
+      ]
+    },
+    "life": {
+      "scenario": "Shopping at a local night market (pasar malam) or convenience store.",
+      "key_phrases": [
+        "Tumpang tanya",
+        "Berapa ni?",
+        "Boleh je / Tak ada hal"
+      ]
+    },
+    "tech": {
+      "scenario": "Chatting on WhatsApp with a delivery rider or colleague about your arrival status.",
+      "key_phrases": [
+        "OTW dah",
+        "Tunggu jap",
+        "Nanti kita roger"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually ask 'How much is this?' in Malaysian Malay?",
+      "answer": "Berapa ni?"
+    },
+    {
+      "question": "What is the formal Malay expression for 'Please wait a minute'?",
+      "answer": "Sila tunggu sebentar."
+    },
+    {
+      "question": "How do Malaysians casually say 'I am on the way' using local slang/abbreviation?",
+      "answer": "OTW dah"
+    },
+    {
+      "question": "What is a common casual phrase used to say 'No problem / Can do'?",
+      "answer": "Tak ada hal / Boleh je"
+    }
+  ]
+}
