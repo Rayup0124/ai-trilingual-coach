@@ -1,0 +1,107 @@
+{
+  "theme": "Technology & Development",
+  "vocabulary_focus": [
+    {
+      "concept": "System maintenance",
+      "expressions": {
+        "en": "System maintenance",
+        "cn": "系统维护",
+        "bm_formal": "Penyelenggaraan sistem",
+        "bm_casual": "Maintenance sistem"
+      }
+    },
+    {
+      "concept": "Internet connection",
+      "expressions": {
+        "en": "Internet connection",
+        "cn": "网络连接",
+        "bm_formal": "Sambungan internet",
+        "bm_casual": "Line internet / Connection"
+      }
+    },
+    {
+      "concept": "Software update",
+      "expressions": {
+        "en": "Software update",
+        "cn": "软件更新",
+        "bm_formal": "Kemas kini perisian",
+        "bm_casual": "Update software"
+      }
+    },
+    {
+      "concept": "Data backup",
+      "expressions": {
+        "en": "Data backup",
+        "cn": "数据备份",
+        "bm_formal": "Salinan simpanan data",
+        "bm_casual": "Backup data"
+      }
+    },
+    {
+      "concept": "Technical glitch / Error",
+      "expressions": {
+        "en": "Technical error",
+        "cn": "技术故障",
+        "bm_formal": "Ralat teknikal",
+        "bm_casual": "Error / Jamm"
+      }
+    },
+    {
+      "concept": "Application launch",
+      "expressions": {
+        "en": "App launch",
+        "cn": "应用程序发布",
+        "bm_formal": "Pelancaran aplikasi",
+        "bm_casual": "Launch app"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing server downtime and IT maintenance with your team lead.",
+      "key_phrases": [
+        "Sistem sedang mengalami ralat teknikal",
+        "Kita perlu buat maintenance sistem malam ni",
+        "Jangan lupa backup data sebelum balik"
+      ]
+    },
+    "life": {
+      "scenario": "Complaining about slow home broadband with the customer service hotline.",
+      "key_phrases": [
+        "Line internet saya selalu lambat hari ni",
+        "Sambungan internet terputus tiba-tiba",
+        "Boleh bantu saya check connection ni?"
+      ]
+    },
+    "tech": {
+      "scenario": "Preparing for a new mobile app release with the development team.",
+      "key_phrases": [
+        "Pelancaran aplikasi dijadualkan esok",
+        "Pastikan semua update software sudah siap",
+        "Testing app dah selesai ke belum?"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Data backup' in Malaysian office slang?",
+      "answer": "Backup data"
+    },
+    {
+      "question": "What is the formal Malay term for 'System maintenance'?",
+      "answer": "Penyelenggaraan sistem"
+    },
+    {
+      "question": "Translate 'Internet connection' using the common casual Malaysian blend.",
+      "answer": "Line internet / Connection"
+    },
+    {
+      "question": "What is the formal Malay term for 'Software update'?",
+      "answer": "Kemas kini perisian"
+    },
+    {
+      "question": "How do you casually express a 'Technical error' in a quick chat with colleagues?",
+      "answer": "Error / Ralat teknikal"
+    }
+  ]
+}
