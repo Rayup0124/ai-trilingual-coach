@@ -1,0 +1,103 @@
+{
+  "theme": "Office Communication",
+  "vocabulary_focus": [
+    {
+      "concept": "Schedule a meeting",
+      "expressions": {
+        "en": "Let's schedule a meeting.",
+        "cn": "我们开个会吧。",
+        "bm_formal": "Mari kita jadualkan mesyuarat.",
+        "bm_casual": "Jom kita set meeting."
+      }
+    },
+    {
+      "concept": "Follow up / Check status",
+      "expressions": {
+        "en": "I am following up on this matter.",
+        "cn": "我来跟进这件事。",
+        "bm_formal": "Saya ingin susuli perkara ini.",
+        "bm_casual": "Saya nak follow up pasal ni."
+      }
+    },
+    {
+      "concept": "Submit report",
+      "expressions": {
+        "en": "Please submit the report by today.",
+        "cn": "请在今天内呈交报告。",
+        "bm_formal": "Sila serahkan laporan ini menjelang hari ini.",
+        "bm_casual": "Tolong hantar report ni hari ni."
+      }
+    },
+    {
+      "concept": "Busy / Swamped",
+      "expressions": {
+        "en": "I am currently very busy with work.",
+        "cn": "我目前工作非常忙。",
+        "bm_formal": "Saya sedang sibuk dengan urusan kerja.",
+        "bm_casual": "Saya tengah busy gila dengan kerja."
+      }
+    },
+    {
+      "concept": "On leave / Off",
+      "expressions": {
+        "en": "I will be on leave tomorrow.",
+        "cn": "我明天休假。",
+        "bm_formal": "Saya akan mengambil cuti pada hari esok.",
+        "bm_casual": "Esok saya cuti."
+      }
+    },
+    {
+      "concept": "Review document",
+      "expressions": {
+        "en": "Please help to check this document.",
+        "cn": "请帮忙检查这份文件。",
+        "bm_formal": "Sila semak dokumen ini.",
+        "bm_casual": "Tolong check dokumen ni jap."
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing project timelines and report submissions with colleagues during a morning standup.",
+      "key_phrases": [
+        "Jom kita set meeting.",
+        "Tolong hantar report ni hari ni.",
+        "Saya nak follow up pasal ni."
+      ]
+    },
+    "life": {
+      "scenario": "Notifying your team in the WhatsApp group chat that you will be taking a day off tomorrow for personal matters.",
+      "key_phrases": [
+        "Esok saya cuti.",
+        "Saya tengah busy gila dengan kerja.",
+        "Saya nak follow up pasal ni."
+      ]
+    },
+    "tech": {
+      "scenario": "Asking a colleague to review a shared Google Doc via Slack and check the updated system files.",
+      "key_phrases": [
+        "Tolong check dokumen ni jap.",
+        "Mari kita jadualkan mesyuarat.",
+        "Sila semak dokumen ini."
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Let's set a meeting' in Malaysian office culture?",
+      "answer": "Jom kita set meeting."
+    },
+    {
+      "question": "What is the formal Malay expression for 'Please submit the report'?",
+      "answer": "Sila serahkan laporan ini menjelang hari ini."
+    },
+    {
+      "question": "How do you casually say 'I am on leave tomorrow'?",
+      "answer": "Esok saya cuti."
+    },
+    {
+      "question": "What is the casual way to say 'I want to follow up on this'?",
+      "answer": "Saya nak follow up pasal ni."
+    }
+  ]
+}
