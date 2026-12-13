@@ -1,0 +1,103 @@
+{
+  "theme": "Daily Life",
+  "vocabulary_focus": [
+    {
+      "concept": "Wait a minute",
+      "expressions": {
+        "en": "Wait a minute / Hold on",
+        "cn": "等一下 / 稍等",
+        "bm_formal": "Sila tunggu sebentar",
+        "bm_casual": "Tunggu kejap / Sekejap"
+      }
+    },
+    {
+      "concept": "Where are you going?",
+      "expressions": {
+        "en": "Where are you going?",
+        "cn": "你要去哪里？",
+        "bm_formal": "Hendak ke manakah anda?",
+        "bm_casual": "Nak pergi mana?"
+      }
+    },
+    {
+      "concept": "How much is this?",
+      "expressions": {
+        "en": "How much is this?",
+        "cn": "这个多少钱？",
+        "bm_formal": "Berapakah harga ini?",
+        "bm_casual": "Berapa ni?"
+      }
+    },
+    {
+      "concept": "Never mind",
+      "expressions": {
+        "en": "Never mind / It's okay",
+        "cn": "没关系 / 算了",
+        "bm_formal": "Tidak mengapa",
+        "bm_casual": "Tak apa"
+      }
+    },
+    {
+      "concept": "Let's eat",
+      "expressions": {
+        "en": "Let's go eat",
+        "cn": "我们去吃东西",
+        "bm_formal": "Marilah kita pergi makan",
+        "bm_casual": "Jom makan"
+      }
+    },
+    {
+      "concept": "Do you understand?",
+      "expressions": {
+        "en": "Do you understand?",
+        "cn": "你明白吗？",
+        "bm_formal": "Adakah anda faham?",
+        "bm_casual": "Faham tak?"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Asking a colleague to hold on while you finish a task, and checking if they understand the instructions.",
+      "key_phrases": [
+        "Tunggu kejap, saya buat ini dulu.",
+        "Faham tak arahan tadi?",
+        "Tak apa, kita boleh bincang esok."
+      ]
+    },
+    "life": {
+      "scenario": "Buying food at a local mamak stall or kopitiam and asking for the price.",
+      "key_phrases": [
+        "Boss, jom makan sini!",
+        "Berapa ni untuk teh tarik dan roti canai?",
+        "Tak apa, saya bayar pakai QR."
+      ]
+    },
+    "tech": {
+      "scenario": "Troubleshooting an app issue with a colleague or customer via WhatsApp chat.",
+      "key_phrases": [
+        "Sekejap, saya check system dulu.",
+        "Nak pergi mana screen ni lepas tekan 'submit'?",
+        "Faham tak error message tu?"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Wait a minute' in Malaysian Malay?",
+      "answer": "Tunggu kejap / Sekejap"
+    },
+    {
+      "question": "What is the casual Malay phrase for 'Let's eat'?",
+      "answer": "Jom makan"
+    },
+    {
+      "question": "How do you ask 'How much is this?' casually?",
+      "answer": "Berapa ni?"
+    },
+    {
+      "question": "What is the casual Malay expression for 'Never mind'?",
+      "answer": "Tak apa"
+    }
+  ]
+}
