@@ -1,0 +1,103 @@
+{
+  "theme": "Technology & Development",
+  "vocabulary_focus": [
+    {
+      "concept": "System upgrade / Update app",
+      "expressions": {
+        "en": "Please update your application",
+        "cn": "请更新你的应用程序",
+        "bm_formal": "Sila kemas kini aplikasi anda",
+        "bm_casual": "Tolong update app kau"
+      }
+    },
+    {
+      "concept": "Server downtime / Lag",
+      "expressions": {
+        "en": "The network is lagging today",
+        "cn": "今天的网络很卡",
+        "bm_formal": "Rangkaian internet mengalami kelewatan hari ini",
+        "bm_casual": "Line lambatlah hari ni / Lagging teruk"
+      }
+    },
+    {
+      "concept": "Troubleshooting / Restart device",
+      "expressions": {
+        "en": "Try restarting the computer",
+        "cn": "试着重新启动电脑",
+        "bm_formal": "Cuba mulakan semula komputer tersebut",
+        "bm_casual": "Try restart computer tu"
+      }
+    },
+    {
+      "concept": "Data backup / Cloud storage",
+      "expressions": {
+        "en": "Have you backed up your data?",
+        "cn": "你备份数据了吗？",
+        "bm_formal": "Adakah anda telah membuat sandaran data anda?",
+        "bm_casual": "Dah backup data belum?"
+      }
+    },
+    {
+      "concept": "Password reset",
+      "expressions": {
+        "en": "I need to reset my password",
+        "cn": "我需要重置密码",
+        "bm_formal": "Saya perlu menetapkan semula kata laluan saya",
+        "bm_casual": "Aku kena reset password aku"
+      }
+    },
+    {
+      "concept": "Digital payment / E-wallet",
+      "expressions": {
+        "en": "Can I use e-wallet here?",
+        "cn": "这里可以用电子钱包吗？",
+        "bm_formal": "Bolehkah saya menggunakan e-dompet di sini?",
+        "bm_casual": "Boleh scan QR / guna e-wallet tak kat sini?"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing a sudden system crash and server maintenance during an office meeting.",
+      "key_phrases": [
+        "Sila kemas kini sistem",
+        "Rangkaian internet mengalami kelewatan",
+        "Adakah anda telah membuat sandaran data?"
+      ]
+    },
+    "life": {
+      "scenario": "At a café trying to pay using a mobile e-wallet when the internet connection is poor.",
+      "key_phrases": [
+        "Line lambatlah hari ni",
+        "Bolehkah saya menggunakan e-dompet di sini?",
+        "Tolong update app kau"
+      ]
+    },
+    "tech": {
+      "scenario": "Helping a colleague troubleshoot a frozen laptop and locked account.",
+      "key_phrases": [
+        "Cuba mulakan semula komputer tersebut",
+        "Saya perlu menetapkan semula kata laluan saya",
+        "Try restart computer tu"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Please update your app' in Malaysian Malay?",
+      "answer": "Tolong update app kau"
+    },
+    {
+      "question": "What is the formal Malay expression for 'Have you backed up your data?'?",
+      "answer": "Adakah anda telah membuat sandaran data anda?"
+    },
+    {
+      "question": "How do Malaysians casually complain about a slow internet connection?",
+      "answer": "Line lambatlah hari ni / Lagging teruk"
+    },
+    {
+      "question": "How do you formally say 'I need to reset my password'?",
+      "answer": "Saya perlu menetapkan semula kata laluan saya"
+    }
+  ]
+}
