@@ -1,0 +1,103 @@
+{
+  "theme": "Daily Life",
+  "vocabulary_focus": [
+    {
+      "concept": "Excuse me / Sorry to disturb",
+      "expressions": {
+        "en": "Excuse me, can I ask something?",
+        "cn": "不好意思，请问一下？",
+        "bm_formal": "Maafkan saya, boleh saya tanyakan sesuatu?",
+        "bm_casual": "Tumpang tanya / Boss, nak tanya kejap"
+      }
+    },
+    {
+      "concept": "On the way / Coming over",
+      "expressions": {
+        "en": "I am on the way, be there soon.",
+        "cn": "我在路上了，等下到。",
+        "bm_formal": "Saya sedang dalam perjalanan, akan tiba sebentar lagi.",
+        "bm_casual": "On the way / OTW je ni, jap lagi sampai"
+      }
+    },
+    {
+      "concept": "Wait a moment",
+      "expressions": {
+        "en": "Please wait a moment.",
+        "cn": "请等一下。",
+        "bm_formal": "Sila tunggu sebentar.",
+        "bm_casual": "Tunggu kejap / Wait a moment je"
+      }
+    },
+    {
+      "concept": "No problem / You're welcome",
+      "expressions": {
+        "en": "No problem, glad to help.",
+        "cn": "没问题，不客气。",
+        "bm_formal": "Tiada masalah / Sama-sama.",
+        "bm_casual": "Tak apa / Boleh je"
+      }
+    },
+    {
+      "concept": "How much is this?",
+      "expressions": {
+        "en": "How much does this cost?",
+        "cn": "这个多少钱？",
+        "bm_formal": "Berapakah harga bagi barang ini?",
+        "bm_casual": "Berapa ni? / Sikit harga?"
+      }
+    },
+    {
+      "concept": "Let's eat / Grab a meal",
+      "expressions": {
+        "en": "Let's go eat together.",
+        "cn": "我们去吃东西吧。",
+        "bm_formal": "Marilah kita pergi makan bersama-sama.",
+        "bm_casual": "Jom makan!"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "You are running slightly late for a morning client meeting due to heavy traffic and need to inform your colleague.",
+      "key_phrases": [
+        "Maafkan saya, boleh saya tanyakan sesuatu?",
+        "OTW je ni, jap lagi sampai",
+        "Sila tunggu sebentar"
+      ]
+    },
+    "life": {
+      "scenario": "You are at a local mamak stall looking to order food and ask the price of a teh tarik.",
+      "key_phrases": [
+        "Tumpang tanya",
+        "Berapa ni?",
+        "Jom makan!"
+      ]
+    },
+    "tech": {
+      "scenario": "Your colleague asks you to check a system error, and you need to tell them to hold on while you finish testing.",
+      "key_phrases": [
+        "Tunggu kejap",
+        "Tak apa",
+        "Dalam perjalanan"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually tell someone you are 'on the way' in Malaysia? (你如何在马来西亚很地道地跟别人说'我在路上了'？)",
+      "answer": "OTW je ni / On the way"
+    },
+    {
+      "question": "What is the casual Malay phrase for 'Wait a moment'? ('等一下'的马来语日常口语怎么说？)",
+      "answer": "Tunggu kejap"
+    },
+    {
+      "question": "How do you invite someone to eat casually using Malay? (如何用随意的马来语邀请别人去吃东西？)",
+      "answer": "Jom makan!"
+    },
+    {
+      "question": "What is the formal Malay translation for 'Excuse me, can I ask something?' ('打扰一下，请问可以问个问题吗？'的正式马来语是什么？)",
+      "answer": "Maafkan saya, boleh saya tanyakan sesuatu?"
+    }
+  ]
+}
