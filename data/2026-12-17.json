@@ -1,0 +1,103 @@
+{
+  "theme": "Technology & Development",
+  "vocabulary_focus": [
+    {
+      "concept": "System maintenance / System update",
+      "expressions": {
+        "en": "System is under maintenance",
+        "cn": "系统正在维护",
+        "bm_formal": "Sistem sedang dalam penyelenggaraan",
+        "bm_casual": "Sistem tengah 'down' / Sistem sedang 'maintain'"
+      }
+    },
+    {
+      "concept": "Bug / Glitch",
+      "expressions": {
+        "en": "There is a software bug",
+        "cn": "软件有Bug / 有漏洞",
+        "bm_formal": "Terdapat pepijat dalam perisian",
+        "bm_casual": "Ada 'bug' / Ada rosak sikit"
+      }
+    },
+    {
+      "concept": "Launch / Release",
+      "expressions": {
+        "en": "Launch the new application",
+        "cn": "推出新应用程式",
+        "bm_formal": "Melancarkan aplikasi baharu",
+        "bm_casual": "Launch app baru"
+      }
+    },
+    {
+      "concept": "Wi-Fi / Internet connection",
+      "expressions": {
+        "en": "The internet connection is slow",
+        "cn": "网络连接很慢",
+        "bm_formal": "Sambungan internet adalah perlahan",
+        "bm_casual": "Line lambat / Internet slow"
+      }
+    },
+    {
+      "concept": "Data backup",
+      "expressions": {
+        "en": "Please backup your data",
+        "cn": "请备份你的数据",
+        "bm_formal": "Sila buat sandaran data anda",
+        "bm_casual": "Tolong backup data you"
+      }
+    },
+    {
+      "concept": "Password reset",
+      "expressions": {
+        "en": "Reset password",
+        "cn": "重置密码",
+        "bm_formal": "Tetapkan semula kata laluan",
+        "bm_casual": "Reset password"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Notifying your team that the company server is undergoing maintenance and operations will be temporarily disrupted.",
+      "key_phrases": [
+        "Sistem sedang dalam penyelenggaraan",
+        "Terdapat pepijat dalam perisian",
+        "Sila buat sandaran data anda"
+      ]
+    },
+    "life": {
+      "scenario": "Complaining to your friend about a laggy internet connection at a mamak stall while streaming a video.",
+      "key_phrases": [
+        "Sambungan internet adalah perlahan",
+        "Line lambat",
+        "Internet slow"
+      ]
+    },
+    "tech": {
+      "scenario": "Discussing with a developer about the upcoming release timeline of a mobile application and fixing a glitch.",
+      "key_phrases": [
+        "Melancarkan aplikasi baharu",
+        "Ada bug",
+        "Tetapkan semula kata laluan"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'The system is down / under maintenance' in Malaysian Malay?",
+      "answer": "Sistem tengah 'down' / Sistem sedang 'maintain'"
+    },
+    {
+      "question": "What is the formal Malay term for 'Please backup your data'?",
+      "answer": "Sila buat sandaran data anda"
+    },
+    {
+      "question": "How do Malaysians casually express 'The internet connection is slow'?",
+      "answer": "Line lambat / Internet slow"
+    },
+    {
+      "question": "What is the formal Malay translation for 'Reset password'?",
+      "answer": "Tetapkan semula kata laluan"
+    }
+  ]
+}
