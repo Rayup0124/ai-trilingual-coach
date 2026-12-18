@@ -1,0 +1,103 @@
+{
+  "theme": "Office Communication",
+  "vocabulary_focus": [
+    {
+      "concept": "Excuse me / Sorry to interrupt",
+      "expressions": {
+        "en": "Excuse me, do you have a moment?",
+        "cn": "不好意思，请问有空吗？",
+        "bm_formal": "Maafkan saya, adakah anda mempunyai masa sebentar?",
+        "bm_casual": "Tumpang tanya, ada masa sikit tak?"
+      }
+    },
+    {
+      "concept": "Submit a report",
+      "expressions": {
+        "en": "I would like to submit this report.",
+        "cn": "我想提交这份报告。",
+        "bm_formal": "Saya ingin menyerahkan laporan ini.",
+        "bm_casual": "Saya nak hantar report ni."
+      }
+    },
+    {
+      "concept": "Postpone a meeting",
+      "expressions": {
+        "en": "Can we reschedule the meeting?",
+        "cn": "我们可以改期开会吗？",
+        "bm_formal": "Bolehkah kita menangguhkan mesyuarat ini?",
+        "bm_casual": "Boleh tak kita anjakkan meeting ni?"
+      }
+    },
+    {
+      "concept": "Working from home",
+      "expressions": {
+        "en": "I am working from home today.",
+        "cn": "我今天居家办公。",
+        "bm_formal": "Saya bekerja dari rumah hari ini.",
+        "bm_casual": "Hari ni saya WFH / kerja dari rumah."
+      }
+    },
+    {
+      "concept": "On the way / Coming over",
+      "expressions": {
+        "en": "I am on my way to the meeting room.",
+        "cn": "我正在去会议室的路上。",
+        "bm_formal": "Saya sedang dalam perjalanan ke bilik mesyuarat.",
+        "bm_casual": "Saya tengah on the way ke meeting room."
+      }
+    },
+    {
+      "concept": "Follow up / Check status",
+      "expressions": {
+        "en": "I am following up on this matter.",
+        "cn": "我来跟进这件事。",
+        "bm_formal": "Saya ingin membuat susulan mengenai perkara ini.",
+        "bm_casual": "Saya nak follow up pasal benda ni."
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Approaching your manager or colleague to submit a monthly performance report and asking to discuss it briefly.",
+      "key_phrases": [
+        "Maafkan saya, adakah anda mempunyai masa sebentar?",
+        "Saya ingin menyerahkan laporan ini.",
+        "Saya nak follow up pasal benda ni."
+      ]
+    },
+    "life": {
+      "scenario": "Chatting with office mates at the pantry about your work arrangement for the week.",
+      "key_phrases": [
+        "Hari ni saya WFH / kerja dari rumah.",
+        "Tumpang tanya, ada masa sikit tak?",
+        "Saya tengah on the way."
+      ]
+    },
+    "tech": {
+      "scenario": "Sending a message on Slack or WhatsApp to a client or team member to reschedule a virtual meeting.",
+      "key_phrases": [
+        "Boleh tak kita anjakkan meeting ni?",
+        "Bolehkah kita menangguhkan mesyuarat?",
+        "Saya nak hantar report ni."
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Can we reschedule the meeting?' in Malaysian office slang/casual Malay?",
+      "answer": "Boleh tak kita anjakkan meeting ni?"
+    },
+    {
+      "question": "What is the formal Malay expression for 'I would like to submit this report'?",
+      "answer": "Saya ingin menyerahkan laporan ini."
+    },
+    {
+      "question": "How do Malaysians casually say 'I am on my way' in the office context?",
+      "answer": "Saya tengah on the way."
+    },
+    {
+      "question": "What is the formal expression for 'Excuse me, do you have a moment?'",
+      "answer": "Maafkan saya, adakah anda mempunyai masa sebentar?"
+    }
+  ]
+}
