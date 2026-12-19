@@ -1,0 +1,103 @@
+{
+  "theme": "Daily Life",
+  "vocabulary_focus": [
+    {
+      "concept": "Wait a moment / Hold on",
+      "expressions": {
+        "en": "Wait a moment, please",
+        "cn": "请等一下",
+        "bm_formal": "Sila tunggu sebentar",
+        "bm_casual": "Tunggu kejap / Sikit je"
+      }
+    },
+    {
+      "concept": "How much is this?",
+      "expressions": {
+        "en": "How much does this cost?",
+        "cn": "这个多少钱？",
+        "bm_formal": "Berapakah harga ini?",
+        "bm_casual": "Berapa ni?"
+      }
+    },
+    {
+      "concept": "Where is?",
+      "expressions": {
+        "en": "Where is the location of?",
+        "cn": "请问在哪里？",
+        "bm_formal": "Di manakah lokasi?",
+        "bm_casual": "Mana nak cari?"
+      }
+    },
+    {
+      "concept": "I understand",
+      "expressions": {
+        "en": "I understand the situation",
+        "cn": "我明白了 / 我懂",
+        "bm_formal": "Saya faham",
+        "bm_casual": "Faham / Tau dah"
+      }
+    },
+    {
+      "concept": "Never mind / It's okay",
+      "expressions": {
+        "en": "It does not matter",
+        "cn": "没关系 / 算了",
+        "bm_formal": "Tidak apa-apa",
+        "bm_casual": "Tak apa / Tak kisah"
+      }
+    },
+    {
+      "concept": "See you later",
+      "expressions": {
+        "en": "See you again later",
+        "cn": "等会儿见",
+        "bm_formal": "Jumpa lagi nanti",
+        "bm_casual": "Jumpa lagi / Nanti roger"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Asking a colleague to hold on while you check a file, then confirming you understand the instructions.",
+      "key_phrases": [
+        "Sila tunggu sebentar (Tunggu kejap)",
+        "Saya faham (Faham)",
+        "Jumpa lagi nanti (Nanti roger)"
+      ]
+    },
+    "life": {
+      "scenario": "Buying food at a local mamak stall, asking for the price, and telling the cashier it's okay when change is small.",
+      "key_phrases": [
+        "Berapa ni?",
+        "Tak apa",
+        "Terima kasih"
+      ]
+    },
+    "tech": {
+      "scenario": "Troubleshooting an app issue with IT support and asking where a specific menu button is located.",
+      "key_phrases": [
+        "Di manakah lokasi?",
+        "Tunggu kejap",
+        "Saya faham"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Wait a moment' (Hold on a bit) in Malay?",
+      "answer": "Tunggu kejap"
+    },
+    {
+      "question": "What is the formal Malay translation for 'How much is this?'",
+      "answer": "Berapakah harga ini?"
+    },
+    {
+      "question": "How do you casually tell someone 'It's okay / Never mind'?",
+      "answer": "Tak apa"
+    },
+    {
+      "question": "Translate 'I understand' into formal Malay.",
+      "answer": "Saya faham"
+    }
+  ]
+}
