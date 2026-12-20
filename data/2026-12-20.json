@@ -1,0 +1,107 @@
+{
+  "theme": "Technology & Development",
+  "vocabulary_focus": [
+    {
+      "concept": "System maintenance / System down",
+      "expressions": {
+        "en": "The system is currently undergoing maintenance.",
+        "cn": "系统目前正在维护中。",
+        "bm_formal": "Sistem sedang dalam penyelenggaraan.",
+        "bm_casual": "Sistem tengah servis / Sistem down."
+      }
+    },
+    {
+      "concept": "Launch an app / Go live",
+      "expressions": {
+        "en": "We are ready to launch the new application.",
+        "cn": "我们准备好上线新应用程序了。",
+        "bm_formal": "Kami bersedia untuk melancarkan aplikasi baharu.",
+        "bm_casual": "Kitorang ready nak launch apps baru."
+      }
+    },
+    {
+      "concept": "Wi-Fi connection / Internet speed",
+      "expressions": {
+        "en": "The internet connection is very slow today.",
+        "cn": "今天的网络连接非常慢。",
+        "bm_formal": "Sambungan internet adalah sangat perlahan hari ini.",
+        "bm_casual": "Line internet slow gila hari ni."
+      }
+    },
+    {
+      "concept": "Software update / Upgrade",
+      "expressions": {
+        "en": "Please update your software to the latest version.",
+        "cn": "请将您的软件更新到最新版本。",
+        "bm_formal": "Sila kemas kini perisian anda ke versi terkini.",
+        "bm_casual": "Tolong update software korang ke version paling latest."
+      }
+    },
+    {
+      "concept": "Data backup / Cloud storage",
+      "expressions": {
+        "en": "Don't forget to backup your files to the cloud.",
+        "cn": "别忘了把你的文件备份到云端。",
+        "bm_formal": "Jangan lupa membuat sandaran fail anda ke awan.",
+        "bm_casual": "Jangan lupa backup fail korang dalam cloud."
+      }
+    },
+    {
+      "concept": "Bug fixing / Troubleshooting",
+      "expressions": {
+        "en": "The development team is fixing the bugs right now.",
+        "cn": "开发团队现在正在修复错误。",
+        "bm_formal": "Pasukan pembangunan sedang membaiki ralat tersebut sekarang.",
+        "bm_casual": "Team dev tengah settlekan bug sekarang."
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing a server glitch and app launch delay during a morning standup meeting with local colleagues.",
+      "key_phrases": [
+        "Sistem sedang dalam penyelenggaraan",
+        "Team dev tengah settlekan bug",
+        "Kami bersedia untuk melancarkan aplikasi baharu"
+      ]
+    },
+    "life": {
+      "scenario": "Complaining to a friend at a mamak stall about slow mobile data and phone updates.",
+      "key_phrases": [
+        "Line internet slow gila hari ni",
+        "Tolong update software korang",
+        "Jangan lupa backup fail korang"
+      ]
+    },
+    "tech": {
+      "scenario": "Troubleshooting a cloud integration error with a freelance software engineer over WhatsApp.",
+      "key_phrases": [
+        "Sistem tengah down",
+        "Backup fail dalam cloud",
+        "Versi terkini"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'The system is down' in Malaysian tech slang?",
+      "answer": "Sistem down"
+    },
+    {
+      "question": "Translate to formal Malay: 'Please update your software to the latest version.'",
+      "answer": "Sila kemas kini perisian anda ke versi terkini."
+    },
+    {
+      "question": "What is the casual Malaysian expression for 'slow internet connection'?",
+      "answer": "Line internet slow"
+    },
+    {
+      "question": "How do you say 'We are ready to launch the new application' formally?",
+      "answer": "Kami bersedia untuk melancarkan aplikasi baharu."
+    },
+    {
+      "question": "Translate 'Don't forget to backup your files' into casual Malaysian context.",
+      "answer": "Jangan lupa backup fail korang."
+    }
+  ]
+}
