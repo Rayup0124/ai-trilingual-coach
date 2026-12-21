@@ -1,0 +1,103 @@
+{
+  "theme": "Office Communication",
+  "vocabulary_focus": [
+    {
+      "concept": "To postpone a meeting",
+      "expressions": {
+        "en": "Let's postpone the meeting.",
+        "cn": "我们把会议推迟吧。",
+        "bm_formal": "Mari kita tangguhkan mesyuarat ini.",
+        "bm_casual": "Kita anjak meeting ni lah."
+      }
+    },
+    {
+      "concept": "To follow up on a task",
+      "expressions": {
+        "en": "I will follow up on this matter.",
+        "cn": "我会跟进这件事。",
+        "bm_formal": "Saya akan susuli perkara ini.",
+        "bm_casual": "Nanti saya follow-up benda ni."
+      }
+    },
+    {
+      "concept": "To submit a report",
+      "expressions": {
+        "en": "Please submit the report by today.",
+        "cn": "请在今天内提交报告。",
+        "bm_formal": "Sila serahkan laporan ini menjelang hari ini.",
+        "bm_casual": "Tolong hantar report ni hari ni tau."
+      }
+    },
+    {
+      "concept": "Take your time / No rush",
+      "expressions": {
+        "en": "No rush, take your time.",
+        "cn": "不急，慢慢来。",
+        "bm_formal": "Tidak mengapa, ambil masa anda.",
+        "bm_casual": "Tak apa, take your time."
+      }
+    },
+    {
+      "concept": "Out of office / Busy",
+      "expressions": {
+        "en": "I am currently in a meeting.",
+        "cn": "我现在正在开会。",
+        "bm_formal": "Saya sedang menghadiri mesyuarat sekarang.",
+        "bm_casual": "Sekarang ni saya tengah busy meeting."
+      }
+    },
+    {
+      "concept": "Please check / review",
+      "expressions": {
+        "en": "Please review this document.",
+        "cn": "请审阅这份文件。",
+        "bm_formal": "Sila semak dokumen ini.",
+        "bm_casual": "Tolong tengok-tengok sikit dokumen ni."
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Rescheduling a discussion with your Malaysian boss or colleague due to an urgent client call.",
+      "key_phrases": [
+        "Kita anjak meeting ni lah.",
+        "Nanti saya follow-up benda ni.",
+        "Sekarang ni saya tengah busy meeting."
+      ]
+    },
+    "life": {
+      "scenario": "Chatting with office teammates in the pantry about delaying lunch because of pending work.",
+      "key_phrases": [
+        "Tak apa, take your time.",
+        "Sila semak dokumen ini.",
+        "Tolong hantar report ni hari ni tau."
+      ]
+    },
+    "tech": {
+      "scenario": "Messaging in a WhatsApp work group about reviewing a shared PDF file and submitting digital feedback.",
+      "key_phrases": [
+        "Tolong tengok-tengok sikit dokumen ni.",
+        "Saya akan susuli perkara ini.",
+        "Mari kita tangguhkan mesyuarat ini."
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually tell a colleague 'Let's postpone the meeting' in Malaysian office slang?",
+      "answer": "Kita anjak meeting ni lah."
+    },
+    {
+      "question": "What is the formal Malay expression for 'Please submit the report'?",
+      "answer": "Sila serahkan laporan ini."
+    },
+    {
+      "question": "How do you say 'I will follow up' using the casual rojak style (Malay + English)?",
+      "answer": "Nanti saya follow-up."
+    },
+    {
+      "question": "What is the formal way to say 'Please review this document'?",
+      "answer": "Sila semak dokumen ini."
+    }
+  ]
+}
