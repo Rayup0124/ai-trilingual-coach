@@ -1,0 +1,103 @@
+{
+  "theme": "Daily Life",
+  "vocabulary_focus": [
+    {
+      "concept": "Let's eat / Grab a meal",
+      "expressions": {
+        "en": "Let's go eat",
+        "cn": "去吃东西 / 找吃",
+        "bm_formal": "Mari kita pergi makan",
+        "bm_casual": "Jom makan"
+      }
+    },
+    {
+      "concept": "Wait a moment / Hold on",
+      "expressions": {
+        "en": "Wait a minute",
+        "cn": "等一下",
+        "bm_formal": "Sila tunggu sebentar",
+        "bm_casual": "Tunggu kejap / Sikit je"
+      }
+    },
+    {
+      "concept": "How much is this?",
+      "expressions": {
+        "en": "How much does this cost?",
+        "cn": "这个多少钱？",
+        "bm_formal": "Berapakah harga ini?",
+        "bm_casual": "Berapa ni?"
+      }
+    },
+    {
+      "concept": "Where is it located?",
+      "expressions": {
+        "en": "Where is this place?",
+        "cn": "在哪里？",
+        "bm_formal": "Di manakah lokasinya?",
+        "bm_casual": "Kat mana ni?"
+      }
+    },
+    {
+      "concept": "No problem / Never mind",
+      "expressions": {
+        "en": "No worries / Never mind",
+        "cn": "没关系 / 别担心",
+        "bm_formal": "Tidak mengapa / Tiada masalah",
+        "bm_casual": "Tak apa / Don't worry"
+      }
+    },
+    {
+      "concept": "Understood / Got it",
+      "expressions": {
+        "en": "Understood",
+        "cn": "明白了 / 知道了",
+        "bm_formal": "Saya faham",
+        "bm_casual": "Faham / On lah"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Coordinating lunch with colleagues in an office setting and confirming task completion.",
+      "key_phrases": [
+        "Jom makan (Let's go eat)",
+        "Tunggu kejap (Wait a minute)",
+        "Faham / On lah (Understood / Let's do it)"
+      ]
+    },
+    "life": {
+      "scenario": "Shopping at a local night market (pasar malam) and asking for prices.",
+      "key_phrases": [
+        "Berapa ni? (How much is this?)",
+        "Kat mana ni? (Where is it?)",
+        "Tak apa (No worries)"
+      ]
+    },
+    "tech": {
+      "scenario": "Messaging a tech support vendor or colleague via WhatsApp regarding a system issue.",
+      "key_phrases": [
+        "Tiada masalah (No problem)",
+        "Sila tunggu sebentar (Please wait a moment)",
+        "Saya faham (I understand)"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Let's go eat' in Malaysian Malay?",
+      "answer": "Jom makan"
+    },
+    {
+      "question": "What is the casual way to ask 'How much is this?' (Berapa ni?)",
+      "answer": "Berapa ni?"
+    },
+    {
+      "question": "How do you say 'Wait a minute' casually using 'kejap'?",
+      "answer": "Tunggu kejap"
+    },
+    {
+      "question": "What is the casual equivalent for 'No problem / Never mind'?",
+      "answer": "Tak apa"
+    }
+  ]
+}
