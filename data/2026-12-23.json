@@ -1,0 +1,107 @@
+{
+  "theme": "Technology & Development",
+  "vocabulary_focus": [
+    {
+      "concept": "System upgrade / Software update",
+      "expressions": {
+        "en": "System update",
+        "cn": "系统更新",
+        "bm_formal": "Kemas kini sistem",
+        "bm_casual": "Update sistem"
+      }
+    },
+    {
+      "concept": "Internet connection / Network lag",
+      "expressions": {
+        "en": "Slow internet connection",
+        "cn": "网速慢 / 网络卡顿",
+        "bm_formal": "Sambungan internet perlahan",
+        "bm_casual": "Line slow / Lag"
+      }
+    },
+    {
+      "concept": "Data backup / Cloud storage",
+      "expressions": {
+        "en": "Data backup",
+        "cn": "数据备份",
+        "bm_formal": "Penyandaran data",
+        "bm_casual": "Backup data"
+      }
+    },
+    {
+      "concept": "App crashing / Error",
+      "expressions": {
+        "en": "The application crashed",
+        "cn": "应用程序崩溃 / 闪退",
+        "bm_formal": "Aplikasi telah terhenti",
+        "bm_casual": "App hang / Force close"
+      }
+    },
+    {
+      "concept": "Restart device / Reboot",
+      "expressions": {
+        "en": "Restart the device",
+        "cn": "重启设备",
+        "bm_formal": "Mulakan semula peranti",
+        "bm_casual": "Restart device / On-off balik"
+      }
+    },
+    {
+      "concept": "Technical support / IT help",
+      "expressions": {
+        "en": "Technical support",
+        "cn": "技术支持",
+        "bm_formal": "Sokongan teknikal",
+        "bm_casual": "Bantuan IT / Tech support"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing a server maintenance schedule and data security with colleagues in the office.",
+      "key_phrases": [
+        "Sila buat backup data sebelum kemas kini sistem.",
+        "Pastikan sambungan internet stabil untuk mesyuarat online.",
+        "Sila rujuk kepada sokongan teknikal jika ada masalah."
+      ]
+    },
+    "life": {
+      "scenario": "Dealing with a malfunctioning mobile application while trying to order food delivery at home.",
+      "key_phrases": [
+        "App ni selalu hang la, tolong restart phone.",
+        "Line slow sangat hari ni, tak boleh order makanan.",
+        "Cuba update app tu ke versi terkini."
+      ]
+    },
+    "tech": {
+      "scenario": "Troubleshooting a software bug and system lag during a development sprint.",
+      "key_phrases": [
+        "Sistem mengalami masalah kerana sambungan internet perlahan.",
+        "Aplikasi terhenti secara tiba-tiba semasa proses muat naik.",
+        "Sila hubungi bahagian bantuan IT untuk mengkaji semula error ini."
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'System update' in Malaysian Malay?",
+      "answer": "Update sistem"
+    },
+    {
+      "question": "What is the formal Malay term for 'Data backup'?",
+      "answer": "Penyandaran data"
+    },
+    {
+      "question": "How do Malaysians casually complain about a slow internet connection?",
+      "answer": "Line slow / Lag"
+    },
+    {
+      "question": "What is the formal expression for 'Restart the device'?",
+      "answer": "Mulakan semula peranti"
+    },
+    {
+      "question": "How do you say 'Technical support' in formal Malay?",
+      "answer": "Sokongan teknikal"
+    }
+  ]
+}
