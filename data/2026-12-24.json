@@ -1,0 +1,103 @@
+{
+  "theme": "Office Communication",
+  "vocabulary_focus": [
+    {
+      "concept": "Schedule a meeting",
+      "expressions": {
+        "en": "Let's schedule a meeting.",
+        "cn": "我们安排一个会议吧。",
+        "bm_formal": "Mari kita jadualkan mesyuarat.",
+        "bm_casual": "Jom set meeting."
+      }
+    },
+    {
+      "concept": "Submit a report",
+      "expressions": {
+        "en": "Please submit the report by today.",
+        "cn": "请在今天内提交报告。",
+        "bm_formal": "Sila serahkan laporan menjelang hari ini.",
+        "bm_casual": "Tolong hantar report hari ni ya."
+      }
+    },
+    {
+      "concept": "On behalf of",
+      "expressions": {
+        "en": "On behalf of the management",
+        "cn": "代表管理层",
+        "bm_formal": "Bagi pihak pengurusan",
+        "bm_casual": "Mewakili pihak management"
+      }
+    },
+    {
+      "concept": "Follow up",
+      "expressions": {
+        "en": "I will follow up on this matter.",
+        "cn": "我会跟进这件事。",
+        "bm_formal": "Saya akan susuli perkara ini.",
+        "bm_casual": "Nanti saya follow up hal ni."
+      }
+    },
+    {
+      "concept": "Take leave",
+      "expressions": {
+        "en": "I am taking emergency leave today.",
+        "cn": "我今天请紧急假。",
+        "bm_formal": "Saya mengambil cuti kecemasan hari ini.",
+        "bm_casual": "Hari ni saya ambil cuti emergency."
+      }
+    },
+    {
+      "concept": "Work from home",
+      "expressions": {
+        "en": "Tomorrow I will work from home.",
+        "cn": "明天我将居家办公。",
+        "bm_formal": "Esok saya akan bekerja dari rumah.",
+        "bm_casual": "Esok saya WFH."
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing project deadlines and coordinating with team members in a Malaysian corporate office.",
+      "key_phrases": [
+        "Jom set meeting untuk bincang project ni.",
+        "Tolong hantar report sebelum pukul 5 petang.",
+        "Nanti saya follow up dengan client."
+      ]
+    },
+    "life": {
+      "scenario": "Informing your supervisor or colleagues about taking sudden leave due to personal matters.",
+      "key_phrases": [
+        "Hari ni saya ambil cuti emergency.",
+        "Bagi pihak team, takziah diucapkan.",
+        "Esok saya dah masuk office balik."
+      ]
+    },
+    "tech": {
+      "scenario": "Communicating via WhatsApp work groups regarding remote work setups and virtual meetings.",
+      "key_phrases": [
+        "Esok saya WFH, apa-apa boleh roger.",
+        "Link Google Meet sudah di-share dalam group.",
+        "Tolong update status task dalam system."
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Let's schedule a meeting' in Malaysian office slang?",
+      "answer": "Jom set meeting."
+    },
+    {
+      "question": "What is the formal Malay expression for 'Please submit the report'?",
+      "answer": "Sila serahkan laporan."
+    },
+    {
+      "question": "How do Malaysians commonly express 'I will follow up' in casual office conversation?",
+      "answer": "Nanti saya follow up."
+    },
+    {
+      "question": "What is the formal Malay term for 'Work from home'?",
+      "answer": "Bekerja dari rumah."
+    }
+  ]
+}
