@@ -1,0 +1,103 @@
+{
+  "theme": "Daily Life",
+  "vocabulary_focus": [
+    {
+      "concept": "Excuse me / Sorry to bother",
+      "expressions": {
+        "en": "Excuse me / Sorry to bother you",
+        "cn": "不好意思 / 打扰一下",
+        "bm_formal": "Maafkan saya / Mengganggu sebentar",
+        "bm_casual": "Tumpang tanya / Kacau sikit"
+      }
+    },
+    {
+      "concept": "Wait a moment",
+      "expressions": {
+        "en": "Wait a moment / Hold on",
+        "cn": "等一下",
+        "bm_formal": "Sila tunggu sebentar",
+        "bm_casual": "Tunggu kejap / Sikit je"
+      }
+    },
+    {
+      "concept": "How much is this?",
+      "expressions": {
+        "en": "How much does this cost?",
+        "cn": "这个多少钱？",
+        "bm_formal": "Berapakah harga ini?",
+        "bm_casual": "Berapa ni?"
+      }
+    },
+    {
+      "concept": "Can you give a discount?",
+      "expressions": {
+        "en": "Can you give a cheaper price / discount?",
+        "cn": "可以便宜一点吗？",
+        "bm_formal": "Bolehkah diberikan diskaun?",
+        "bm_casual": "Boleh kurang sikit tak / Boleh diskaun?"
+      }
+    },
+    {
+      "concept": "Where is the location?",
+      "expressions": {
+        "en": "Where is this place located?",
+        "cn": "请问在哪里？",
+        "bm_formal": "Di manakah lokasinya?",
+        "bm_casual": "Kat mana ni?"
+      }
+    },
+    {
+      "concept": "See you later",
+      "expressions": {
+        "en": "See you later / Bye",
+        "cn": "待会儿见 / 拜拜",
+        "bm_formal": "Jumpa lagi",
+        "bm_casual": "Jumpa lagi / Nak jalan dulu"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Stepping into a colleague's cubicle to ask a quick question about a report.",
+      "key_phrases": [
+        "Tumpang tanya, ada masa kejap?",
+        "Sila tunggu sebentar, saya semak fail ini.",
+        "Jumpa lagi di mesyuarat petang nanti."
+      ]
+    },
+    "life": {
+      "scenario": "Shopping at a local night market (pasar malam) and bargaining for food.",
+      "key_phrases": [
+        "Berapa ni satu paket?",
+        "Boleh kurang sikit tak, bos?",
+        "Terima kasih, jumpa lagi!"
+      ]
+    },
+    "tech": {
+      "scenario": "Messaging a tech support or e-hailing driver on WhatsApp about a pickup location.",
+      "key_phrases": [
+        "Maafkan saya, di manakah lokasinya sekarang?",
+        "Tunggu kejap, saya sedang turun.",
+        "Terima kasih atas bantuan anda."
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Wait a moment' in Malaysian Malay?",
+      "answer": "Tunggu kejap"
+    },
+    {
+      "question": "What is the formal Malay phrase for 'Excuse me / Sorry to bother you'?",
+      "answer": "Maafkan saya / Mengganggu sebentar"
+    },
+    {
+      "question": "How do you ask 'Can you give a discount?' in casual everyday Malay?",
+      "answer": "Boleh kurang sikit tak? / Boleh diskaun?"
+    },
+    {
+      "question": "Translate 'Where is this?' into casual spoken Malay (Kat).",
+      "answer": "Kat mana ni?"
+    }
+  ]
+}
