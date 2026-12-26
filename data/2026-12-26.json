@@ -1,0 +1,103 @@
+{
+  "theme": "Technology & Development",
+  "vocabulary_focus": [
+    {
+      "concept": "System upgrade / Software update",
+      "expressions": {
+        "en": "System update",
+        "cn": "系统更新",
+        "bm_formal": "Kemas kini sistem",
+        "bm_casual": "Update sistem"
+      }
+    },
+    {
+      "concept": "Troubleshooting / Checking technical issues",
+      "expressions": {
+        "en": "Check the problem / Troubleshoot",
+        "cn": "排查故障 / 检查问题",
+        "bm_formal": "Menyelesaikan masalah teknikal",
+        "bm_casual": "Tengok problem / Check masalah"
+      }
+    },
+    {
+      "concept": "Internet connection / Wi-Fi signal",
+      "expressions": {
+        "en": "Internet connection",
+        "cn": "网络连接",
+        "bm_formal": "Sambungan internet",
+        "bm_casual": "Line internet / Connection"
+      }
+    },
+    {
+      "concept": "Server crash / System down",
+      "expressions": {
+        "en": "System is down / Server crash",
+        "cn": "系统崩溃 / 服务器瘫痪",
+        "bm_formal": "Sistem mengalami gangguan",
+        "bm_casual": "Server down / System kong"
+      }
+    },
+    {
+      "concept": "Restart the device / Reboot",
+      "expressions": {
+        "en": "Restart the device",
+        "cn": "重启设备",
+        "bm_formal": "Mulakan semula peranti",
+        "bm_casual": "Restart device / Off on balik"
+      }
+    },
+    {
+      "concept": "Data backup / Cloud storage",
+      "expressions": {
+        "en": "Backup data",
+        "cn": "数据备份",
+        "bm_formal": "Penyimpanan salinan data",
+        "bm_casual": "Backup data"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing a sudden system failure with your IT team in the office.",
+      "key_phrases": [
+        "Server down, bos tak boleh login",
+        "Tolong check masalah kat sistem ni",
+        "Kena buat update segera"
+      ]
+    },
+    "life": {
+      "scenario": "Complaining about slow home internet speed with a local service provider.",
+      "key_phrases": [
+        "Line internet slow sangat hari ni",
+        "Connection terputus-putus",
+        "Nak kena restart router ni"
+      ]
+    },
+    "tech": {
+      "scenario": "Explaining a mobile app deployment and bug fixing process to a developer colleague.",
+      "key_phrases": [
+        "Lepas siap code, kita backup data dulu",
+        "Sistem mengalami gangguan lepas update",
+        "Testing feature baru dalam app"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'System is down' or 'Server crashed' in Malaysian Malay?",
+      "answer": "Server down / System kong"
+    },
+    {
+      "question": "What is the formal Malay translation for 'System update'?",
+      "answer": "Kemas kini sistem"
+    },
+    {
+      "question": "How do locals casually refer to the internet connection or Wi-Fi signal?",
+      "answer": "Line internet / Connection"
+    },
+    {
+      "question": "What is the formal expression for 'Restart the device'?",
+      "answer": "Mulakan semula peranti"
+    }
+  ]
+}
