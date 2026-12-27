@@ -1,0 +1,103 @@
+{
+  "theme": "Office Communication",
+  "vocabulary_focus": [
+    {
+      "concept": "Schedule a meeting",
+      "expressions": {
+        "en": "Let's schedule a meeting",
+        "cn": "我们开个会吧 / 安排一个会议",
+        "bm_formal": "Mari kita jadualkan mesyuarat",
+        "bm_casual": "Jom set meeting / Jom *call meeting*"
+      }
+    },
+    {
+      "concept": "Follow up on a task",
+      "expressions": {
+        "en": "I'm following up on",
+        "cn": "我跟进一下关于",
+        "bm_formal": "Saya ingin susuli tentang",
+        "bm_casual": "Saya nak *chase* / *follow up* pasal"
+      }
+    },
+    {
+      "concept": "Submit a report",
+      "expressions": {
+        "en": "Please submit the report",
+        "cn": "请提交报告",
+        "bm_formal": "Sila serahkan laporan",
+        "bm_casual": "Tolong hantar report"
+      }
+    },
+    {
+      "concept": "On leave / Out of office",
+      "expressions": {
+        "en": "I am on leave today",
+        "cn": "我今天休假",
+        "bm_formal": "Saya sedang mengambil cuti hari ini",
+        "bm_casual": "Hari ni saya cuti / *Off* hari ni"
+      }
+    },
+    {
+      "concept": "Let's discuss later",
+      "expressions": {
+        "en": "Let's discuss this later",
+        "cn": "我们迟点再讨论",
+        "bm_formal": "Mari kita bincangkan perkara ini kemudian",
+        "bm_casual": "Nanti kita *discuss* balik"
+      }
+    },
+    {
+      "concept": "Will get back to you",
+      "expressions": {
+        "en": "I will get back to you soon",
+        "cn": "我稍后回复你",
+        "bm_formal": "Saya akan memaklumkan kepada anda kelak",
+        "bm_casual": "Nanti saya *update* balik"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing project timelines and deliverables with your team lead in a Malaysian office.",
+      "key_phrases": [
+        "Jom set meeting untuk bincang project ni",
+        "Nanti saya update balik progress report",
+        "Sila serahkan laporan sebelum pukul 5 petang"
+      ]
+    },
+    "life": {
+      "scenario": "Chatting with colleagues in the office pantry about taking time off for a long weekend.",
+      "key_phrases": [
+        "Hari ni saya cuti, jangan cari saya ya",
+        "Nanti kita discuss balik pasal cuti raya",
+        "Jom minum kopi dulu"
+      ]
+    },
+    "tech": {
+      "scenario": "Coordinating via WhatsApp work groups or Slack regarding a system bug or pending IT ticket.",
+      "key_phrases": [
+        "Saya nak follow up pasal IT ticket yang pending",
+        "Nanti saya update dalam group ni",
+        "Mari kita jadualkan mesyuarat online untuk troubleshoot"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Let's set a meeting' in Malaysian office slang?",
+      "answer": "Jom set meeting"
+    },
+    {
+      "question": "What is the formal Malay expression for 'Please submit the report'?",
+      "answer": "Sila serahkan laporan"
+    },
+    {
+      "question": "How do Malaysians casually say 'I will get back to you' using rojak language?",
+      "answer": "Nanti saya update balik"
+    },
+    {
+      "question": "What is the formal way to say 'I am taking leave'?",
+      "answer": "Saya sedang mengambil cuti"
+    }
+  ]
+}
