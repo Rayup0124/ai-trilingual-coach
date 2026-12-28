@@ -1,0 +1,103 @@
+{
+  "theme": "Daily Life",
+  "vocabulary_focus": [
+    {
+      "concept": "Let's meet up / Hang out",
+      "expressions": {
+        "en": "Let's meet up",
+        "cn": "我们约个时间见面吧 / 约起来",
+        "bm_formal": "Marilah kita berjumpa",
+        "bm_casual": "Jom jumpa / Jom mamak"
+      }
+    },
+    {
+      "concept": "Wait a minute / Hold on",
+      "expressions": {
+        "en": "Wait a minute",
+        "cn": "等一下 / 稍等",
+        "bm_formal": "Sila tunggu sebentar",
+        "bm_casual": "Tunggu kejap / Sikit je"
+      }
+    },
+    {
+      "concept": "How much is this?",
+      "expressions": {
+        "en": "How much is this?",
+        "cn": "这个多少钱？",
+        "bm_formal": "Berapakah harga ini?",
+        "bm_casual": "Berapa ni?"
+      }
+    },
+    {
+      "concept": "No problem / Never mind",
+      "expressions": {
+        "en": "No problem / Never mind",
+        "cn": "没问题 / 算了 / 不用谢",
+        "bm_formal": "Tiada masalah",
+        "bm_casual": "Tak apa / Boleh je"
+      }
+    },
+    {
+      "concept": "On the way",
+      "expressions": {
+        "en": "On the way",
+        "cn": "在路上了 / 正在赶去",
+        "bm_formal": "Dalam perjalanan",
+        "bm_casual": "On the way / OTW"
+      }
+    },
+    {
+      "concept": "Busy / Swamped",
+      "expressions": {
+        "en": "I'm busy right now",
+        "cn": "我现在很忙",
+        "bm_formal": "Saya sedang sibuk",
+        "bm_casual": "Sibuk ni / Tak sempat"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Arranging an impromptu sync meeting with a colleague and letting them know you are rushing over.",
+      "key_phrases": [
+        "Jom jumpa dekat pantry kejap",
+        "Tunggu kejap, saya dalam perjalanan",
+        "Maaf, saya tengah sibuk sekarang"
+      ]
+    },
+    "life": {
+      "scenario": "Bargaining or asking for prices at the neighborhood pasar malam (night market) and deciding to grab supper.",
+      "key_phrases": [
+        "Berapa ni, abang?",
+        "Tak apa, saya tengok dulu",
+        "Jom mamak malam ni"
+      ]
+    },
+    "tech": {
+      "scenario": "Messaging a tech support teammate via WhatsApp about a system lag while fixing a bug.",
+      "key_phrases": [
+        "Tunggu kejap, sistem sedang loading",
+        "Tak ada masalah, saya dah setelkan",
+        "On the way check error log"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Wait a minute' in Malaysian Malay?",
+      "answer": "Tunggu kejap"
+    },
+    {
+      "question": "What is the formal Malay expression for 'Let's meet up'?",
+      "answer": "Marilah kita berjumpa"
+    },
+    {
+      "question": "How do Malaysians casually ask 'How much is this?'",
+      "answer": "Berapa ni?"
+    },
+    {
+      "question": "Translate 'On the way' into casual Malaysian text slang/speech.",
+      "answer": "OTW / On the way"
+    }
+  ]
+}
