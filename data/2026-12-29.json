@@ -1,0 +1,103 @@
+{
+  "theme": "Technology & Development",
+  "vocabulary_focus": [
+    {
+      "concept": "To upgrade / Update system",
+      "expressions": {
+        "en": "Update the system",
+        "cn": "更新系统",
+        "bm_formal": "Memperbaharui sistem",
+        "bm_casual": "Update sistem"
+      }
+    },
+    {
+      "concept": "Error / Bug",
+      "expressions": {
+        "en": "There is a bug",
+        "cn": "有Bug / 故障",
+        "bm_formal": "Terdapat ralat",
+        "bm_casual": "Ada bug / Error"
+      }
+    },
+    {
+      "concept": "Restart / Reboot",
+      "expressions": {
+        "en": "Restart the device",
+        "cn": "重启设备",
+        "bm_formal": "Mulakan semula peranti",
+        "bm_casual": "Restart phone/laptop"
+      }
+    },
+    {
+      "concept": "Internet connection / Wifi",
+      "expressions": {
+        "en": "Slow internet connection",
+        "cn": "网络慢",
+        "bm_formal": "Sambungan internet perlahan",
+        "bm_casual": "Line slow / Wifi bengong"
+      }
+    },
+    {
+      "concept": "Download / Install",
+      "expressions": {
+        "en": "Download the app",
+        "cn": "下载应用程序",
+        "bm_formal": "Muat turun aplikasi",
+        "bm_casual": "Download app"
+      }
+    },
+    {
+      "concept": "Password / Reset",
+      "expressions": {
+        "en": "Forgot password",
+        "cn": "忘记密码",
+        "bm_formal": "Lupa kata laluan",
+        "bm_casual": "Lupa password"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing a software glitch during a morning stand-up meeting with your local Malaysian colleagues.",
+      "key_phrases": [
+        "Ada bug dalam system ni",
+        "Tolong update software",
+        "Sistem ni kena restart dulu"
+      ]
+    },
+    "life": {
+      "scenario": "Trying to connect to the cafe Wi-Fi to pay for your meal using a QR e-wallet app.",
+      "key_phrases": [
+        "Line slow sangatlah kat sini",
+        "Kejap ya, saya nak download app",
+        "Lupa password e-wallet"
+      ]
+    },
+    "tech": {
+      "scenario": "Troubleshooting a client's mobile app issue over a customer support WhatsApp chat.",
+      "key_phrases": [
+        "Sila muat turun versi terkini",
+        "Terdapat ralat pada aplikasi",
+        "Sila mulakan semula peranti anda"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'The internet line is slow' in Malaysian Malay?",
+      "answer": "Line slow"
+    },
+    {
+      "question": "What is the formal Malay term for 'Forgot password'?",
+      "answer": "Lupa kata laluan"
+    },
+    {
+      "question": "How do you casually tell someone to 'Restart the system'?",
+      "answer": "Restart sistem"
+    },
+    {
+      "question": "What is the formal Malay translation for 'Download the application'?",
+      "answer": "Muat turun aplikasi"
+    }
+  ]
+}
