@@ -1,0 +1,103 @@
+{
+  "theme": "Office Communication",
+  "vocabulary_focus": [
+    {
+      "concept": "Schedule a meeting",
+      "expressions": {
+        "en": "Let's schedule a meeting",
+        "cn": "我们安排一个会议",
+        "bm_formal": "Marilah kita jadualkan satu mesyuarat",
+        "bm_casual": "Jom set meeting"
+      }
+    },
+    {
+      "concept": "Review documents",
+      "expressions": {
+        "en": "Please review these documents",
+        "cn": "请审核这些文件",
+        "bm_formal": "Sila semak dokumen-dokumen ini",
+        "bm_casual": "Tengok-tengok dokumen ni kejap"
+      }
+    },
+    {
+      "concept": "Follow up",
+      "expressions": {
+        "en": "I will follow up on this matter",
+        "cn": "我会跟进这件事",
+        "bm_formal": "Saya akan susuli perkara ini",
+        "bm_casual": "Nanti saya follow up hal ni"
+      }
+    },
+    {
+      "concept": "Submit report",
+      "expressions": {
+        "en": "Submit the report by today",
+        "cn": "今天内提交报告",
+        "bm_formal": "Hantar laporan ini sebelum penghujung hari ini",
+        "bm_casual": "Hantar report hari ni tau"
+      }
+    },
+    {
+      "concept": "Out of office",
+      "expressions": {
+        "en": "I am currently out of the office",
+        "cn": "我目前不在办公室",
+        "bm_formal": "Saya sedang berada di luar pejabat",
+        "bm_casual": "Saya tak ada kat office sekarang"
+      }
+    },
+    {
+      "concept": "On the way / Heading there",
+      "expressions": {
+        "en": "I am on my way to the office",
+        "cn": "我正在去办公室的路上",
+        "bm_formal": "Saya sedang dalam perjalanan ke pejabat",
+        "bm_casual": "On the way to office ni"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Coordinating a project deadline and urgent document review with your manager or team members.",
+      "key_phrases": [
+        "Sila semak dokumen-dokumen ini",
+        "Nanti saya follow up hal ni",
+        "Hantar report hari ni tau"
+      ]
+    },
+    "life": {
+      "scenario": "Chatting with colleagues in the office pantry about arriving late due to traffic.",
+      "key_phrases": [
+        "On the way to office ni",
+        "Saya tak ada kat office sekarang",
+        "Jom set meeting"
+      ]
+    },
+    "tech": {
+      "scenario": "Communicating via Slack or WhatsApp work groups regarding online meetings and file sharing.",
+      "key_phrases": [
+        "Jom set meeting",
+        "Nanti saya follow up hal ni",
+        "Sila semak dokumen-dokumen ini"
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Let's set a meeting' in Malaysian office slang?",
+      "answer": "Jom set meeting"
+    },
+    {
+      "question": "What is the formal Malay expression for 'Please review these documents'?",
+      "answer": "Sila semak dokumen-dokumen ini"
+    },
+    {
+      "question": "How do you casually tell a colleague 'I am on the way to the office'?",
+      "answer": "On the way to office ni"
+    },
+    {
+      "question": "What is the formal Malay term for 'I will follow up on this matter'?",
+      "answer": "Saya akan susuli perkara ini"
+    }
+  ]
+}
