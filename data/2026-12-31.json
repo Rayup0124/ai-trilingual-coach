@@ -1,0 +1,103 @@
+{
+  "theme": "Daily Life",
+  "vocabulary_focus": [
+    {
+      "concept": "Excuse me / Sorry to disturb",
+      "expressions": {
+        "en": "Excuse me, can I ask a question?",
+        "cn": "不好意思，请问一下？",
+        "bm_formal": "Maafkan saya, boleh saya tanyakan sesuatu?",
+        "bm_casual": "Tumpang tanya / Boss, nak tanya kejap?"
+      }
+    },
+    {
+      "concept": "Wait a moment",
+      "expressions": {
+        "en": "Wait a minute, please.",
+        "cn": "请等一下。",
+        "bm_formal": "Sila tunggu sebentar.",
+        "bm_casual": "Tunggu jap / Dulu sikit"
+      }
+    },
+    {
+      "concept": "No problem / Can do",
+      "expressions": {
+        "en": "No problem, can do.",
+        "cn": "没问题，可以办到。",
+        "bm_formal": "Tiada masalah, boleh diuruskan.",
+        "bm_casual": "Boleh tak ada masalah / On je"
+      }
+    },
+    {
+      "concept": "Let's go / Move",
+      "expressions": {
+        "en": "Let's go now.",
+        "cn": "我们现在走吧。",
+        "bm_formal": "Mari kita bertolak sekarang.",
+        "bm_casual": "Jom jalan / Jom gerak"
+      }
+    },
+    {
+      "concept": "Already settled / Done",
+      "expressions": {
+        "en": "It has been settled.",
+        "cn": "已经搞定了。",
+        "bm_formal": "Urusan tersebut telah selesai.",
+        "bm_casual": "Setel sudah / Dah settle"
+      }
+    },
+    {
+      "concept": "Later / Afterwards",
+      "expressions": {
+        "en": "I will do it later.",
+        "cn": "我等一下再做。",
+        "bm_formal": "Saya akan lakukannya kemudian.",
+        "bm_casual": "Nanti saya buat / Nanti dulu"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Asking a colleague to check a document and telling them you will do it shortly.",
+      "key_phrases": [
+        "Tumpang tanya, boleh semak dokumen ini?",
+        "Tunggu jap, saya buat nanti.",
+        "Dah settle, bos boleh check."
+      ]
+    },
+    "life": {
+      "scenario": "Meeting a friend at a mamak stall and deciding to order food.",
+      "key_phrases": [
+        "Jom gerak ke mamak.",
+        "Tumpang tanya, nak order apa?",
+        "Tak ada masalah, on je."
+      ]
+    },
+    "tech": {
+      "scenario": "Troubleshooting a system error with IT support over WhatsApp.",
+      "key_phrases": [
+        "Boss, nak tanya kejap, sistem error.",
+        "Tunggu sebentar, saya sedang check.",
+        "Dah settle, boleh guna semula."
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Wait a minute' in Malaysian Malay?",
+      "answer": "Tunggu jap"
+    },
+    {
+      "question": "What is the formal Malay expression for 'Excuse me, can I ask a question?'",
+      "answer": "Maafkan saya, boleh saya tanyakan sesuatu?"
+    },
+    {
+      "question": "How do you casually say 'Let's go' or 'Move' when leaving a place?",
+      "answer": "Jom gerak / Jom jalan"
+    },
+    {
+      "question": "How do Malaysians casually express that something is successfully completed or done?",
+      "answer": "Dah settle / Setel"
+    }
+  ]
+}
