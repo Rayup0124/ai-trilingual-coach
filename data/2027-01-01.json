@@ -1,0 +1,103 @@
+{
+  "theme": "Daily Life",
+  "vocabulary_focus": [
+    {
+      "concept": "Excuse me / Sorry to disturb",
+      "expressions": {
+        "en": "Excuse me, can I ask something?",
+        "cn": "请问一下 / 借过一下",
+        "bm_formal": "Maafkan saya, boleh saya tanyakan sesuatu?",
+        "bm_casual": "Tumpang tanya / Nak tanya sikit"
+      }
+    },
+    {
+      "concept": "Wait a moment / Hold on",
+      "expressions": {
+        "en": "Please wait a moment.",
+        "cn": "请等一下",
+        "bm_formal": "Sila tunggu sebentar.",
+        "bm_casual": "Tunggu jap / Dulu sikit"
+      }
+    },
+    {
+      "concept": "How much is this?",
+      "expressions": {
+        "en": "How much does this cost?",
+        "cn": "这个多少钱？",
+        "bm_formal": "Berapakah harga benda ini?",
+        "bm_casual": "Berapa ni? / Sini berapa?"
+      }
+    },
+    {
+      "concept": "On the way / Heading there",
+      "expressions": {
+        "en": "I am currently on my way.",
+        "cn": "我正在路上了",
+        "bm_formal": "Saya sedang dalam perjalanan.",
+        "bm_casual": "On the way dah / OTW"
+      }
+    },
+    {
+      "concept": "Settling the bill / Pay",
+      "expressions": {
+        "en": "I want to pay the bill, please.",
+        "cn": "我要买单 / 结账",
+        "bm_formal": "Saya ingin membuat pembayaran.",
+        "bm_casual": "Nak bayar / Kira je"
+      }
+    },
+    {
+      "concept": "Never mind / It's okay",
+      "expressions": {
+        "en": "It doesn't matter / Never mind.",
+        "cn": "没关系 / 算了",
+        "bm_formal": "Tidak mengapa.",
+        "bm_casual": "Tak apa / Tak kisah"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Asking a busy colleague for quick assistance in the office.",
+      "key_phrases": [
+        "Tumpang tanya, ada masa sikit?",
+        "Sila tunggu sebentar, saya sedang siapkan laporan.",
+        "Tak apa, saya boleh buat kemudian."
+      ]
+    },
+    "life": {
+      "scenario": "Buying fruits at a local neighbourhood pasar malam (night market).",
+      "key_phrases": [
+        "Nak tanya, epal ni berapa sekilo?",
+        "Tunggu jap, saya ambil beg plastik.",
+        "Tak apa, simpan baki tu."
+      ]
+    },
+    "tech": {
+      "scenario": "Messaging a Grab driver who is stuck in traffic and running late.",
+      "key_phrases": [
+        "Abang di mana sekarang?",
+        "Saya sedang dalam perjalanan (OTW) ke sini.",
+        "Maaf, tunggu sebentar ya, saya jalan jem."
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'Excuse me / Let me ask' in Malaysian daily life?",
+      "answer": "Tumpang tanya / Nak tanya sikit"
+    },
+    {
+      "question": "Translate 'Wait a moment' into casual Malay.",
+      "answer": "Tunggu jap"
+    },
+    {
+      "question": "What is the casual Malay expression for being 'on the way'?",
+      "answer": "OTW / On the way dah"
+    },
+    {
+      "question": "How do you say 'Never mind / It's okay' casually?",
+      "answer": "Tak apa"
+    }
+  ]
+}
