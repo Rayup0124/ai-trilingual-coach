@@ -1,0 +1,103 @@
+{
+  "theme": "Technology & Development",
+  "vocabulary_focus": [
+    {
+      "concept": "System upgrade / Software update",
+      "expressions": {
+        "en": "System update",
+        "cn": "系统更新",
+        "bm_formal": "Kemas kini sistem",
+        "bm_casual": "Update sistem"
+      }
+    },
+    {
+      "concept": "Internet connection / Wi-Fi",
+      "expressions": {
+        "en": "Internet connection",
+        "cn": "网络连接",
+        "bm_formal": "Sambungan internet",
+        "bm_casual": "Line internet / Line wifi"
+      }
+    },
+    {
+      "concept": "Error / System crash / Bug",
+      "expressions": {
+        "en": "System error / Bug",
+        "cn": "系统错误 / Bug",
+        "bm_formal": "Ralat sistem",
+        "bm_casual": "Error / Sangkut / Lag"
+      }
+    },
+    {
+      "concept": "Restart / Reboot",
+      "expressions": {
+        "en": "Restart the device",
+        "cn": "重启设备",
+        "bm_formal": "Mulakan semula peranti",
+        "bm_casual": "Restart phone / Tutup buka balik"
+      }
+    },
+    {
+      "concept": "Download / Install",
+      "expressions": {
+        "en": "Download the app",
+        "cn": "下载应用程序",
+        "bm_formal": "Muat turun aplikasi",
+        "bm_casual": "Download apps"
+      }
+    },
+    {
+      "concept": "Send a file / Document",
+      "expressions": {
+        "en": "Send the file via WhatsApp",
+        "cn": "通过WhatsApp发送文件",
+        "bm_formal": "Menghantar fail melalui WhatsApp",
+        "bm_casual": "Send file/document through WhatsApp"
+      }
+    }
+  ],
+  "practice_scenarios": {
+    "work": {
+      "scenario": "Discussing a software bug and system update with your IT team or colleagues in a Malaysian office.",
+      "key_phrases": [
+        "Sila buat kemas kini sistem sekarang.",
+        "Ada ralat pada sistem payroll kita.",
+        "Tolong send fail tu through WhatsApp."
+      ]
+    },
+    "life": {
+      "scenario": "Troubleshooting home Wi-Fi or mobile data issues with a service provider or family member.",
+      "key_phrases": [
+        "Line internet slow sangat hari ni.",
+        "Cuba restart router tu dulu.",
+        "Macam mana nak download apps ni?"
+      ]
+    },
+    "tech": {
+      "scenario": "Collaborating with developers or tech support on app deployment and debugging.",
+      "key_phrases": [
+        "Aplikasi ni selalu lag dan sangkut.",
+        "Sila muat turun versi terbaru.",
+        "Ralat sistem berlaku semasa proses instalasi."
+      ]
+    }
+  },
+  "quiz_toggle": [
+    {
+      "question": "How do you casually say 'System Update' in Malaysian Malay?",
+      "answer": "Update sistem"
+    },
+    {
+      "question": "What is the formal Malay term for 'Internet connection'?",
+      "answer": "Sambungan internet"
+    },
+    {
+      "question": "How do locals casually describe a phone or app that is lagging or freezing?",
+      "answer": "Lag / Sangkut"
+    },
+    {
+      "question": "What is the formal Malay term for 'Download the application'?",
+      "answer": "Muat turun aplikasi"
+    }
+  ]
+}
